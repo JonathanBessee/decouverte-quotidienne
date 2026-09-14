@@ -17,7 +17,7 @@ Ce n'est pas de la superstition folklorique mais du droit sérieusement appliqu�
 Si une intelligence artificielle causait un dommage aujourd'hui, faudrait-il, comme au Moyen Âge pour les animaux, la « juger » elle-même plutôt que ses propriétaires ou concepteurs ?
 
 ## Mes 3 points retenus
-1. 
+1. ce genre de proces a duré de 1200 a 1700 donc pratiquement 500 ans quand meme.
 2. 
 3. 
 
