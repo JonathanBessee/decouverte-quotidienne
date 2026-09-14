@@ -19,7 +19,7 @@ Si une intelligence artificielle causait un dommage aujourd'hui, faudrait-il, co
 ## Mes 3 points retenus
 1. ce genre de proces a duré de 1200 a 1700 donc pratiquement 500 ans quand meme.
 2. Les cochons étaient les plus susceptibles de commettre des délits, car considérés comme les plus proches de l'homme, très nombreux et servaient d'éboueurs en ville.
-3. 
+3. Il y avait des instances civiles, des huissiers et des avocats pour les bêtes. Le clergé en a même excommunié certaines. Pour les actes de zoophilie, c'était au bûcher pour l'homme et la bête. 
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
