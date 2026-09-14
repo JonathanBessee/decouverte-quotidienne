@@ -18,7 +18,7 @@ Si une intelligence artificielle causait un dommage aujourd'hui, faudrait-il, co
 
 ## Mes 3 points retenus
 1. ce genre de proces a duré de 1200 a 1700 donc pratiquement 500 ans quand meme.
-2. 
+2. Les cochons étaient les plus susceptibles de commettre des délits, car considérés comme les plus proches de l'homme, très nombreux et servaient d'éboueurs en ville.
 3. 
 
 ---
