@@ -1,10 +1,8 @@
 # Découverte quotidienne
 
-Un sujet par jour, un approfondissement par semaine. Les fiches sont générées chaque matin (8h Paris) par une routine Claude, en deux volets indépendants : culture générale et code / ingénierie logicielle.
+Un sujet par jour, un approfondissement par semaine. Les fiches sont générées chaque matin (8h Paris) par une routine Claude, en deux volets indépendants : culture générale et code / ingénierie logicielle. Les deux volets partagent le même dossier hebdomadaire `AAAA/Sxx/` et le même `historique.md` ; le domaine de chaque fiche indique à quel volet elle appartient.
 
 ## Volet culture générale
-
-Rotation dans `AAAA/Sxx/` :
 
 | Jour | Domaine |
 |---|---|
@@ -17,8 +15,6 @@ Rotation dans `AAAA/Sxx/` :
 | Dimanche | Approfondissement d'un sujet de la semaine |
 
 ## Volet code & ingénierie logicielle
-
-Rotation dans `code/AAAA/Sxx/` :
 
 | Jour | Domaine |
 |---|---|
@@ -39,7 +35,5 @@ Rotation dans `code/AAAA/Sxx/` :
 
 ## Organisation
 
-- `AAAA/Sxx/` : fiches culture générale, un dossier par semaine ISO (ex. `2026/S38/`)
-- `historique.md` : sujets culture générale déjà traités (évite les doublons)
-- `code/AAAA/Sxx/` : fiches code & ingénierie logicielle, un dossier par semaine ISO
-- `code/historique.md` : sujets code déjà traités (évite les doublons)
+- `AAAA/Sxx/` : toutes les fiches (culture générale + code), un dossier par semaine ISO (ex. `2026/S38/`). Le nom de fichier (`<n>-<jour>-<domaine-slug>-<sujet-slug>.md`) distingue les deux volets par son domaine.
+- `historique.md` : tous les sujets déjà traités, culture générale et code confondus (évite les doublons)
