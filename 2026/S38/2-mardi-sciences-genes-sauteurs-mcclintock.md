@@ -17,9 +17,25 @@ Les transposons qu'elle a découverts occupent près de 45 % du génome humain e
 Si une découverte scientifique juste peut être rejetée pendant trente ans faute de cadre théorique pour l'accueillir, comment repérer aujourd'hui les idées « folles » qui ont raison trop tôt ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Sa découverte a été faite sur des grains de Maïs. Ce qui lui a permis d'observer la recombinaison génétique notamment via le télomère et le centromère
+2. McClintock a travaillé pendant les années 1950 avec celui qui a démontré que les gènes contrôlent le métabolisme 
+3. Identification de nouveaux locus dominants (unités de contrôle) : Disscociator et Activator / Activation de la cassure du chromosome
 
+## Vocabulaire à approfondir :
+1. Télomère
+2. Centromère
+3. Cytogénétique
+4. Transposon
+5. Génome
+6. Méiose
+7. Enjambement / Entrecroisement
+8. Chromosome Homologue
+9. Recombinaison génétique
+10. Mutagène
+11. Organisateur du nucléole
+12. Mitose / anaphase
+13. Chromatide
+14. Endosperme
+15. Activator / Dissociator / Suppressor-mutator
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
