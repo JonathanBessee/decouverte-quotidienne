@@ -17,9 +17,9 @@ Le principe des rai — un registre collectif de propriété qui évolue sans ja
 En quoi le système des rai préfigure-t-il les registres distribués comme la blockchain, et qu'est-ce que ça nous apprend sur ce qui donne vraiment de la valeur à une monnaie ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Les dimensions vont de quelques centimètres à 2 mètres.
+2. La valeur du Rai dépend de son voyage depuis la carrière aux Palaos (quelques 100km de l'île de Yap).
+3. Des tentatives ont été faites de les introduire aux coutumes européennes mais c'est vraiment les pierres qu'ils préféraient. 
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
