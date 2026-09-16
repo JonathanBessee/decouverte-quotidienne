@@ -17,9 +17,9 @@ Comprendre le LSP explique pourquoi un problème d'autocomplétion ou de lint da
 Dans Neovim, lance `:LspInfo` (ou, sous VS Code, ouvre le panneau « Output » et sélectionne l'extension de ton langage) pour voir quel serveur LSP tourne réellement derrière les fonctionnalités de ton éditeur en ce moment.
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Development Tool (editeur) VS. language server (regles de syntaxes, etc...)
+2. Ils echangent leurs fonctionnalites (go to definition, etc...) via capabilities
+3. Necessite toute la codebase sur le disque contrairement au LSIF. c'est le devtool qui gere l'integration du langserv
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
