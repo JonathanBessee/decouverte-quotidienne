@@ -5,3 +5,5 @@
 - 2026-09-15 | Sciences | Les gènes sauteurs de Barbara McClintock | 2026/S38/2-mardi-sciences-genes-sauteurs-mcclintock.md
 - 2026-09-16 | Société & économie | Les pierres rai de l'île de Yap | 2026/S38/3-mercredi-societe-economie-pierres-rai-yap.md
 - 2026-09-16 | Éditeurs & environnements de dev | Le Language Server Protocol (LSP) | 2026/S38/3-mercredi-editeurs-language-server-protocol.md
+- 2026-09-17 | Arts & culture | Le Mystère Picasso, ou comment filmer une toile de l'intérieur | 2026/S38/4-jeudi-arts-culture-mystere-picasso-clouzot.md
+- 2026-09-17 | Conception orientée objet | Favoriser la composition à l'héritage | 2026/S38/4-jeudi-poo-composition-plutot-que-heritage.md
