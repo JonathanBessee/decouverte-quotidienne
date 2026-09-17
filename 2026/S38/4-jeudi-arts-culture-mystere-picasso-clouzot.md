@@ -17,9 +17,9 @@ Le film ne montre jamais le résultat final « posé » : il capture uniquement 
 En filmant uniquement le geste et jamais l'artiste, Clouzot transforme la création en spectacle : est-ce qu'un processus créatif filmé reste vraiment spontané, ou la caméra change-t-elle déjà ce qu'elle regarde ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. henry et pipi se sont deja rencontrés et etaient amis 30 ans auparavant.
+2. le film a ete tourne a Nice en 1953.
+3. la camera filme la toile a l'envers, et on ne voit pas picasso apparaitre.
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
