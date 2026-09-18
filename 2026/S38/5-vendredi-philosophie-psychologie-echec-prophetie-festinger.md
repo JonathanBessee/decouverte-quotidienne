@@ -17,7 +17,7 @@ L'expérience montre qu'un fait qui contredit frontalement une croyance ne suffi
 Si la dissonance cognitive nous pousse à réinterpréter la réalité plutôt qu'à changer d'avis, à quel moment peux-tu repérer ce mécanisme à l'œuvre dans tes propres convictions ?
 
 ## Mes 3 points retenus
-1. 
+1. Les extraterrestres de la planete Clarion ont envoye un message a une femme a chicago pour indiquer une innondation.
 2. 
 3. 
 
