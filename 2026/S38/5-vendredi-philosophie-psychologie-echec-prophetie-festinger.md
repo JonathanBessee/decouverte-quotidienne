@@ -19,7 +19,7 @@ Si la dissonance cognitive nous pousse à réinterpréter la réalité plutôt q
 ## Mes 3 points retenus
 1. Les extraterrestres de la planete Clarion ont envoye un message a une femme a chicago pour indiquer une innondation.
 2. 5 choses pour maintenir : entretenir la croyance / le croyant s'eqt consacré / croyance liée au monde réel / la personne doit reconnaitre les preuves réfutant la croyance / il doit etre entouré d'autres croyants
-3. 
+3. d'apres un politologue (2025) le prosélytisme s'est arreté apres l'echec de la prophétie, les auteurs auraient donc menti pour booster leur carrière 
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
