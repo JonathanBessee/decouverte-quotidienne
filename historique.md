@@ -9,3 +9,5 @@
 - 2026-09-17 | Conception orientée objet | Favoriser la composition à l'héritage | 2026/S38/4-jeudi-poo-composition-plutot-que-heritage.md
 - 2026-09-18 | Philosophie & psychologie | L'échec d'une prophétie : Festinger infiltre une secte de la fin du monde | 2026/S38/5-vendredi-philosophie-psychologie-echec-prophetie-festinger.md
 - 2026-09-18 | Design Patterns | Le pattern Strategy | 2026/S38/5-vendredi-design-patterns-strategy.md
+- 2026-09-19 | Géographie & nature | La catastrophe du lac Nyos | 2026/S38/6-samedi-geographie-nature-catastrophe-lac-nyos.md
+- 2026-09-19 | Architecture logicielle | L'architecture hexagonale (ports & adapters) | 2026/S38/6-samedi-architecture-hexagonale.md
