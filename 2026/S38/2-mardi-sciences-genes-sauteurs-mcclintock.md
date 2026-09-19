@@ -38,4 +38,4 @@ Si une découverte scientifique juste peut être rejetée pendant trente ans fau
 14. Endosperme
 15. Activator / Dissociator / Suppressor-mutator
 ---
-- [ ] ⭐ Approfondir ce sujet dimanche
+- [x] ⭐ Approfondir ce sujet dimanche
