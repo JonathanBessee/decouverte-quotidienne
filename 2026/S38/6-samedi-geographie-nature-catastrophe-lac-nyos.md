@@ -17,9 +17,9 @@ Cette catastrophe a révélé un risque géologique totalement inconnu jusqu'alo
 Un risque naturel peut rester totalement invisible tant qu'il ne s'est pas encore manifesté une première fois : quels autres phénomènes rares mais dévastateurs échappent aujourd'hui à notre vigilance faute de précédent connu ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. La victime la plus éloignée a été retrouvée à 27km du lac Nyos.
+2. Le niveau du lac a diminué d'1m et les arbres autour ont été couchés.
+3. Le système de dégazage est auto-suffisant après première mise en service grâce à une pompe.
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
