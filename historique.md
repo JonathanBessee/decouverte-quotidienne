@@ -11,3 +11,5 @@
 - 2026-09-18 | Design Patterns | Le pattern Strategy | 2026/S38/5-vendredi-design-patterns-strategy.md
 - 2026-09-19 | Géographie & nature | La catastrophe du lac Nyos | 2026/S38/6-samedi-geographie-nature-catastrophe-lac-nyos.md
 - 2026-09-19 | Architecture logicielle | L'architecture hexagonale (ports & adapters) | 2026/S38/6-samedi-architecture-hexagonale.md
+- 2026-09-20 | Approfondissement | Les gènes sauteurs de Barbara McClintock | 2026/S38/7-dimanche-approfondissement-genes-sauteurs-mcclintock.md
+- 2026-09-20 | Approfondissement | L'architecture hexagonale (ports & adapters) | 2026/S38/7-dimanche-approfondissement-code-architecture-hexagonale.md
