@@ -17,9 +17,9 @@ Un différend commercial mineur — une pâtisserie pillée — a servi de prét
 Combien de conflits dans l'histoire portent le nom d'un incident anecdotique (une pâtisserie, une oreille coupée, un vase brisé) alors que les causes réelles étaient bien plus profondes — et pourquoi ces anecdotes restent-elles plus mémorables que les vraies raisons ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. La guerre contre le mexique s'est déclarée 17 apres la première reconnaissance de son independance
+2. l'objectif de cette guerre etait d'obtenir des accords commerciaux
+3. le port de veracruz a du etre reconstruit entierement et 600 000 pesos de dedomagement
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
