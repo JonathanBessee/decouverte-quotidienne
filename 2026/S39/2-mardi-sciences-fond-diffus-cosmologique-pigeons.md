@@ -23,3 +23,4 @@ Combien d'autres découvertes majeures ont commencé comme une source d'erreur q
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

@@ -23,3 +23,4 @@ Si une intelligence artificielle causait un dommage aujourd'hui, faudrait-il, co
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

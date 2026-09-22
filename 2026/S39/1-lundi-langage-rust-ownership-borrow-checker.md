@@ -29,3 +29,4 @@ Corrige-le de deux façons différentes — d'abord avec `s1.clone()`, puis avec
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

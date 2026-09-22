@@ -23,3 +23,4 @@ Repère dans ton code un `if/else` (ou `switch`) qui choisit entre plusieurs fa�
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

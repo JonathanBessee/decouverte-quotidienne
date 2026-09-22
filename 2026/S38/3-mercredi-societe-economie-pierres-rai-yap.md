@@ -23,3 +23,4 @@ En quoi le système des rai préfigure-t-il les registres distribués comme la b
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

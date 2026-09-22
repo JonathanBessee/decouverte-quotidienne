@@ -39,3 +39,4 @@ Si une découverte scientifique juste peut être rejetée pendant trente ans fau
 15. Activator / Dissociator / Suppressor-mutator
 ---
 - [x] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

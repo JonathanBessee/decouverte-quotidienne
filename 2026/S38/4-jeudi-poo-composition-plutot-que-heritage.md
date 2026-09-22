@@ -23,3 +23,4 @@ Reprends une classe de ton code (ou imagine `CanardEnCaoutchouc extends Canard`)
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

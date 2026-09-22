@@ -23,3 +23,4 @@ En filmant uniquement le geste et jamais l'artiste, Clouzot transforme la créat
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

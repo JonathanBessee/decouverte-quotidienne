@@ -23,3 +23,4 @@ Si la dissonance cognitive nous pousse à réinterpréter la réalité plutôt q
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

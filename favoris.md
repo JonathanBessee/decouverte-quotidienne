@@ -1,0 +1,9 @@
+# Favoris
+
+Index des fiches cochées `- [x] 💛 Favori`. Ne contient que des liens vers les fiches d'origine (pas de copie) — mis à jour automatiquement par la routine quotidienne.
+
+<!-- Format : - AAAA-MM-JJ | Sujet | chemin/vers/fiche.md -->
+
+## Culture générale
+
+## Code & ingénierie logicielle

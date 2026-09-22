@@ -23,3 +23,4 @@ Prends une fonction de ton code qui appelle directement une bibliothèque extern
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

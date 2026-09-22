@@ -32,8 +32,11 @@ Un sujet par jour, un approfondissement par semaine. Les fiches sont générées
 2. Remplir la section **Mes 3 points retenus** (technique Feynman : l'expliquer simplement).
 3. Cocher `- [x] ⭐ Approfondir ce sujet dimanche` sur la fiche préférée de la semaine (un ⭐ par volet).
    Sans case cochée, le dimanche porte sur le sujet jugé le plus riche.
+4. Cocher `- [x] 💛 Favori` sur toute fiche qui mérite d'être gardée sous la main, cette semaine-ci ou plus tard.
+   La routine ajoute automatiquement un lien vers ces fiches dans `favoris.md`.
 
 ## Organisation
 
 - `AAAA/Sxx/` : toutes les fiches (culture générale + code), un dossier par semaine ISO (ex. `2026/S38/`). Le nom de fichier (`<n>-<jour>-<domaine-slug>-<sujet-slug>.md`) distingue les deux volets par son domaine.
 - `historique.md` : tous les sujets déjà traités, culture générale et code confondus (évite les doublons)
+- `favoris.md` : index (liens, pas de copie) des fiches cochées `💛 Favori`, classées Culture générale / Code

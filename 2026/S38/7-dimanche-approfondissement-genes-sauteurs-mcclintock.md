@@ -38,3 +38,6 @@ Explique à un enfant de 12 ans, en 5 phrases maximum, ce qu'est un « gène sau
 
 ## Ma synthèse
 
+---
+- [ ] 💛 Favori
+

@@ -40,3 +40,6 @@ Construis une petite application de gestion de bibliothèque (emprunter / rendre
 
 ## Ma synthèse
 
+---
+- [ ] 💛 Favori
+

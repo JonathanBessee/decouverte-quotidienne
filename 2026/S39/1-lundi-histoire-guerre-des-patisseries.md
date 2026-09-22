@@ -23,3 +23,4 @@ Combien de conflits dans l'histoire portent le nom d'un incident anecdotique (un
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

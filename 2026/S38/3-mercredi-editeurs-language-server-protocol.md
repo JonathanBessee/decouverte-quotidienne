@@ -23,3 +23,4 @@ Dans Neovim, lance `:LspInfo` (ou, sous VS Code, ouvre le panneau « Output » e
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori

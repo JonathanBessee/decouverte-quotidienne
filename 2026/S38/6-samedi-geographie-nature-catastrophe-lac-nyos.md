@@ -23,3 +23,4 @@ Un risque naturel peut rester totalement invisible tant qu'il ne s'est pas encor
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
+- [ ] 💛 Favori
