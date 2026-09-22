@@ -17,9 +17,9 @@ Cette « panne » est aujourd'hui considérée comme la preuve expérimentale la
 Combien d'autres découvertes majeures ont commencé comme une source d'erreur qu'on cherchait justement à éliminer plutôt qu'à comprendre ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Des pigeons accusés à tort de causer des interférences sur l'antenne.
+2. Quelques kilomètres plus loin un équipe cherchait la même chose qu'eux. 
+3. Cette découverte a donné une preuve sur l'existence du BigBang.
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
