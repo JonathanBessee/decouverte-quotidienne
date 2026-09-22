@@ -33,4 +33,4 @@ git bisect reset  # pour revenir à ton état de départ
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] 💛 Favori
