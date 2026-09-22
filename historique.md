@@ -15,3 +15,5 @@
 - 2026-09-20 | Approfondissement | L'architecture hexagonale (ports & adapters) | 2026/S38/7-dimanche-approfondissement-code-architecture-hexagonale.md
 - 2026-09-21 | Histoire | La guerre des Pâtisseries | 2026/S39/1-lundi-histoire-guerre-des-patisseries.md
 - 2026-09-21 | Langage & écosystème | L'ownership et le borrow checker en Rust | 2026/S39/1-lundi-langage-rust-ownership-borrow-checker.md
+- 2026-09-22 | Sciences | Le bruit parasite qui cachait l'écho du Big Bang (Penzias & Wilson) | 2026/S39/2-mardi-sciences-fond-diffus-cosmologique-pigeons.md
+- 2026-09-22 | Outils | git bisect, la recherche dichotomique d'un bug | 2026/S39/2-mardi-outils-git-bisect.md
