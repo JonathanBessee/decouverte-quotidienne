@@ -17,3 +17,5 @@
 - 2026-09-21 | Langage & écosystème | L'ownership et le borrow checker en Rust | 2026/S39/1-lundi-langage-rust-ownership-borrow-checker.md
 - 2026-09-22 | Sciences | Le bruit parasite qui cachait l'écho du Big Bang (Penzias & Wilson) | 2026/S39/2-mardi-sciences-fond-diffus-cosmologique-pigeons.md
 - 2026-09-22 | Outils | git bisect, la recherche dichotomique d'un bug | 2026/S39/2-mardi-outils-git-bisect.md
+- 2026-09-23 | Société & économie | La bulle du Mississippi (John Law) | 2026/S39/3-mercredi-societe-economie-bulle-mississippi-john-law.md
+- 2026-09-23 | Éditeurs & environnements de dev | tmux, le multiplexeur de terminal | 2026/S39/3-mercredi-editeurs-tmux.md
