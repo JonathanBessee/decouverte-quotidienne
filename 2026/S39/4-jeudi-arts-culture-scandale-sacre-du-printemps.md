@@ -17,9 +17,9 @@ Une œuvre qui déclenche une émeute à sa création devient, quelques décenni
 Combien d'œuvres aujourd'hui considérées comme des chefs-d'œuvre ont d'abord été rejetées, voire hurlées, par leur premier public — et comment distinguer, sur le moment, un rejet qui annonce l'oubli d'un rejet qui annonce l'avant-garde ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Surnommé le massacre du Printemps sous-titré : Tableaux de la Russie païenne en deux parties.
+2. C'est l'histoire d'un rite païen, des vieux sages qui observent la danse à mort d'une fille sacrifié pour obtenir les faveurs du printemps.
+3. Stravinsky va tomber malade quelques semaines après cet accueil catastrophique. En 1914, le sacre du printemps reçoit une ovation délirante. 
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
