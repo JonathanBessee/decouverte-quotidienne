@@ -19,3 +19,5 @@
 - 2026-09-22 | Outils | git bisect, la recherche dichotomique d'un bug | 2026/S39/2-mardi-outils-git-bisect.md
 - 2026-09-23 | Société & économie | La bulle du Mississippi (John Law) | 2026/S39/3-mercredi-societe-economie-bulle-mississippi-john-law.md
 - 2026-09-23 | Éditeurs & environnements de dev | tmux, le multiplexeur de terminal | 2026/S39/3-mercredi-editeurs-tmux.md
+- 2026-09-24 | Arts & culture | Le scandale du Sacre du Printemps | 2026/S39/4-jeudi-arts-culture-scandale-sacre-du-printemps.md
+- 2026-09-24 | Conception orientée objet | Les Value Objects contre la primitive obsession | 2026/S39/4-jeudi-poo-value-objects-primitive-obsession.md
