@@ -17,10 +17,10 @@ Centraliser la validation et le comportement d'un concept métier dans un seul p
 Repère dans ton code une donnée métier représentée par un type primitif nu (un email en `string`, un prix en `float`, un pourcentage en `int`). Crée une petite classe immuable qui l'encapsule, valide sa cohérence dans son constructeur (refuse de construire un email sans arobase, un pourcentage hors de 0-100), puis remplace toutes les utilisations du primitif par ce nouveau type.
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Il y a un très fort lien entre Domain Driven Design et Value Object. 
+2. Les Value Object doivent être immuable (l'état ne peut être modifié après sa création).
+3. On peut, au sein de la classe, ajouter des comparateurs de comportement, des moyens de conversions (classe Monnaie: total, devise), etc...
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] 💛 Favori
