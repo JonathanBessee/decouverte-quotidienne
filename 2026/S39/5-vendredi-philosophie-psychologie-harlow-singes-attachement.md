@@ -17,10 +17,11 @@ En contredisant frontalement le behaviorisme dominant — pour qui seul le renfo
 Cette expérience ne serait plus autorisée aujourd'hui pour des raisons éthiques évidentes : à partir de quel moment le bénéfice scientifique d'une découverte ne justifie-t-il plus la souffrance infligée pour l'obtenir ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Le behaviorisme soutient que l'on s'attache à ceux qui répondent à nos besoins fondamentaux avant tout.
+2. Harlow a prouvé que l'attachement repose surtout sur un lien émotionnel.
+3. <img width="1000" height="809" alt="image" src="https://github.com/user-attachments/assets/efcc38c7-f411-4bc5-86b0-c47c7486fbf7" />. Aujourd'hui retirer un animal à sa maman pour lui faire vivre ça serait bien mal vu. 
+
 
 ---
-- [ ] ⭐ Approfondir ce sujet dimanche
+- [x] ⭐ Approfondir ce sujet dimanche
 - [ ] 💛 Favori
