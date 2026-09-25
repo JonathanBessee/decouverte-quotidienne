@@ -21,3 +21,5 @@
 - 2026-09-23 | Éditeurs & environnements de dev | tmux, le multiplexeur de terminal | 2026/S39/3-mercredi-editeurs-tmux.md
 - 2026-09-24 | Arts & culture | Le scandale du Sacre du Printemps | 2026/S39/4-jeudi-arts-culture-scandale-sacre-du-printemps.md
 - 2026-09-24 | Conception orientée objet | Les Value Objects contre la primitive obsession | 2026/S39/4-jeudi-poo-value-objects-primitive-obsession.md
+- 2026-09-25 | Philosophie & psychologie | Harry Harlow et les mères de substitution | 2026/S39/5-vendredi-philosophie-psychologie-harlow-singes-attachement.md
+- 2026-09-25 | Design Patterns | Le pattern Observer | 2026/S39/5-vendredi-design-patterns-observer.md
