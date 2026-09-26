@@ -23,3 +23,5 @@
 - 2026-09-24 | Conception orientée objet | Les Value Objects contre la primitive obsession | 2026/S39/4-jeudi-poo-value-objects-primitive-obsession.md
 - 2026-09-25 | Philosophie & psychologie | Harry Harlow et les mères de substitution | 2026/S39/5-vendredi-philosophie-psychologie-harlow-singes-attachement.md
 - 2026-09-25 | Design Patterns | Le pattern Observer | 2026/S39/5-vendredi-design-patterns-observer.md
+- 2026-09-26 | Géographie & nature | Surtsey, l'île née d'un volcan | 2026/S39/6-samedi-geographie-nature-ile-surtsey.md
+- 2026-09-26 | Architecture logicielle | CQRS (Command Query Responsibility Segregation) | 2026/S39/6-samedi-architecture-cqrs.md
