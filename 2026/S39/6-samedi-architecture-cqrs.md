@@ -17,9 +17,9 @@ Quand un système a des besoins de lecture et d'écriture très différents (bea
 Prends un endpoint ou une méthode de ton code qui à la fois modifie une donnée et retourne un résultat enrichi (par exemple `creerCommande()` qui insère en base ET retourne la commande complète avec ses relations chargées). Sépare-la en deux : une commande `creerCommande()` qui ne retourne rien (ou juste un identifiant), et une requête séparée `obtenirCommande(id)` appelée ensuite si l'appelant a besoin du détail.
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Gagner en flexibilité et en scalabilité.
+2. A combiner avec de l'event sourcing (stocker tous les events en base de données)
+3. Se combine très bien avec la partie métier du DDD.
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
