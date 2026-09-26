@@ -17,10 +17,10 @@ Surtsey est l'un des seuls endroits au monde où l'on peut observer en temps ré
 Si l'Islande n'avait pas immédiatement interdit tout accès humain à Surtsey dès 1965, qu'aurait-on perdu à jamais comme information scientifique irremplaçable sur la façon dont la vie colonise un territoire vierge ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. Il a fallu 2 mois pour que l'île sorte définitivement de l'eau et face 1km de long pour 174m de haut au point culminant.
+2. Les premiers animaux arrivent à partir de 1980. Des mouettes à dos noir. 
+3. Surtsey pourrait bien disparaître d'ici la fin du siècle au fond de l'océan.
 
 ---
-- [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] ⭐ Approfondir ce sujet dimanche
+- [x] 💛 Favori
