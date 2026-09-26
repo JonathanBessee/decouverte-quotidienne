@@ -23,4 +23,4 @@ Prends un endpoint ou une méthode de ton code qui à la fois modifie une donné
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] 💛 Favori
