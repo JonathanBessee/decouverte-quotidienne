@@ -5,7 +5,9 @@ Index des fiches cochées `- [x] 💛 Favori`. Ne contient que des liens vers le
 <!-- Format : - AAAA-MM-JJ | Sujet | chemin/vers/fiche.md -->
 
 ## Culture générale
+- 2026-09-26 | Surtsey, l'île née d'un volcan | 2026/S39/6-samedi-geographie-nature-ile-surtsey.md
 
 ## Code & ingénierie logicielle
 - 2026-09-22 | git bisect, la recherche dichotomique d'un bug | 2026/S39/2-mardi-outils-git-bisect.md
 - 2026-09-24 | Les Value Objects contre la primitive obsession | 2026/S39/4-jeudi-poo-value-objects-primitive-obsession.md
+- 2026-09-26 | CQRS (Command Query Responsibility Segregation) | 2026/S39/6-samedi-architecture-cqrs.md
