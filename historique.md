@@ -27,3 +27,5 @@
 - 2026-09-26 | Architecture logicielle | CQRS (Command Query Responsibility Segregation) | 2026/S39/6-samedi-architecture-cqrs.md
 - 2026-09-27 | Approfondissement | Harry Harlow et les mères de substitution | 2026/S39/7-dimanche-approfondissement-harlow-attachement.md
 - 2026-09-27 | Approfondissement | CQRS | 2026/S39/7-dimanche-approfondissement-code-cqrs.md
+- 2026-09-28 | Histoire | Le mystère du Mary Celeste | 2026/S40/1-lundi-histoire-mystere-mary-celeste.md
+- 2026-09-28 | Langage & écosystème | L'undefined behavior en C | 2026/S40/1-lundi-langage-c-undefined-behavior.md
