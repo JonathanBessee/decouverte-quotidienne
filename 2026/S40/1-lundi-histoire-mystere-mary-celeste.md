@@ -17,9 +17,9 @@ C'est l'un des rares mystères maritimes qui résiste depuis 150 ans à toute ex
 Face à un mystère vieux de 150 ans où toutes les preuves matérielles ont disparu, à partir de quel moment doit-on accepter qu'une énigme restera à jamais sans réponse plutôt que de continuer à chercher une explication ?
 
 ## Mes 3 points retenus
-1. 
-2. 
-3. 
+1. la mary celeste a ete lancée pour la premiere fois en 1862, c'est une brick-goélette 
+2. l'absence d'equipage s'explique rationnellement par deux hypotheses : fuite de vapeur d'alcool et acte criminel ou mutinerie.
+3. Arthur Conan Doyle fera une de ses premieres fictions sur ce recit : Habakuk Jephson's Statement
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
