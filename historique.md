@@ -31,3 +31,5 @@
 - 2026-09-28 | Langage & écosystème | L'undefined behavior en C | 2026/S40/1-lundi-langage-c-undefined-behavior.md
 - 2026-09-29 | Sciences | Luigi Galvani et l'électricité animale | 2026/S40/2-mardi-sciences-galvani-electricite-animale.md
 - 2026-09-29 | Outils | git worktree, plusieurs dossiers de travail pour un seul dépôt | 2026/S40/2-mardi-outils-git-worktree.md
+- 2026-09-30 | Société & économie | La dette de l'indépendance d'Haïti | 2026/S40/3-mercredi-societe-economie-dette-independance-haiti.md
+- 2026-09-30 | Éditeurs & environnements de dev | Les Dev Containers | 2026/S40/3-mercredi-editeurs-dev-containers.md
