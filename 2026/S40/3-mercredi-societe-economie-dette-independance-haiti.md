@@ -23,4 +23,4 @@ Deux siècles après les faits, comment une dette imposée sous la menace milita
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] 💛 Favori
