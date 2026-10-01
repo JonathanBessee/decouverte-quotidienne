@@ -17,7 +17,7 @@ C'est l'un des rares cas documentés où un pays a dû payer sa propre indépend
 Deux siècles après les faits, comment une dette imposée sous la menace militaire devrait-elle être traitée aujourd'hui — comme une dette légitime à solder définitivement, ou comme une injustice historique appelant réparation ?
 
 ## Mes 3 points retenus
-1. 
+1. Entre 1785 et 1790 Saint Domengue absorbe 37% du marché au esclaves transatlantiqueLes esclaves representes 500 000 personnes
 2. 
 3. 
 
