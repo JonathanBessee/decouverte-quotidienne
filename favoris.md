@@ -6,6 +6,7 @@ Index des fiches cochées `- [x] 💛 Favori`. Ne contient que des liens vers le
 
 ## Culture générale
 - 2026-09-26 | Surtsey, l'île née d'un volcan | 2026/S39/6-samedi-geographie-nature-ile-surtsey.md
+- 2026-09-30 | La dette de l'indépendance d'Haïti | 2026/S40/3-mercredi-societe-economie-dette-independance-haiti.md
 
 ## Code & ingénierie logicielle
 - 2026-09-22 | git bisect, la recherche dichotomique d'un bug | 2026/S39/2-mardi-outils-git-bisect.md

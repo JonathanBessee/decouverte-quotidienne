@@ -33,3 +33,5 @@
 - 2026-09-29 | Outils | git worktree, plusieurs dossiers de travail pour un seul dépôt | 2026/S40/2-mardi-outils-git-worktree.md
 - 2026-09-30 | Société & économie | La dette de l'indépendance d'Haïti | 2026/S40/3-mercredi-societe-economie-dette-independance-haiti.md
 - 2026-09-30 | Éditeurs & environnements de dev | Les Dev Containers | 2026/S40/3-mercredi-editeurs-dev-containers.md
+- 2026-10-01 | Arts & culture | Le Radeau de la Méduse | 2026/S40/4-jeudi-arts-culture-radeau-de-la-meduse.md
+- 2026-10-01 | Conception orientée objet | La loi de Déméter | 2026/S40/4-jeudi-poo-loi-de-demeter.md
