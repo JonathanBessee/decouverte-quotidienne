@@ -35,3 +35,5 @@
 - 2026-09-30 | Éditeurs & environnements de dev | Les Dev Containers | 2026/S40/3-mercredi-editeurs-dev-containers.md
 - 2026-10-01 | Arts & culture | Le Radeau de la Méduse | 2026/S40/4-jeudi-arts-culture-radeau-de-la-meduse.md
 - 2026-10-01 | Conception orientée objet | La loi de Déméter | 2026/S40/4-jeudi-poo-loi-de-demeter.md
+- 2026-10-02 | Philosophie & psychologie | Le paradoxe du bateau de Thésée | 2026/S40/5-vendredi-philosophie-psychologie-bateau-thesee.md
+- 2026-10-02 | Design Patterns | Le pattern Decorator | 2026/S40/5-vendredi-design-patterns-decorator.md
