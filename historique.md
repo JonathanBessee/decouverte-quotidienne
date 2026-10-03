@@ -37,3 +37,5 @@
 - 2026-10-01 | Conception orientée objet | La loi de Déméter | 2026/S40/4-jeudi-poo-loi-de-demeter.md
 - 2026-10-02 | Philosophie & psychologie | Le paradoxe du bateau de Thésée | 2026/S40/5-vendredi-philosophie-psychologie-bateau-thesee.md
 - 2026-10-02 | Design Patterns | Le pattern Decorator | 2026/S40/5-vendredi-design-patterns-decorator.md
+- 2026-10-03 | Géographie & nature | Kawah Ijen, le volcan aux flammes bleues | 2026/S40/6-samedi-geographie-nature-kawah-ijen-flammes-bleues.md
+- 2026-10-03 | Architecture logicielle | Le pattern Strangler Fig | 2026/S40/6-samedi-architecture-strangler-fig.md
