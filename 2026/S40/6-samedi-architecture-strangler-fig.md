@@ -22,5 +22,5 @@ Imagine une API legacy monolithique exposée sur `/api/*`. Place un reverse prox
 3. 
 
 ---
-- [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] ⭐ Approfondir ce sujet dimanche
+- [x] 💛 Favori
