@@ -39,3 +39,5 @@
 - 2026-10-02 | Design Patterns | Le pattern Decorator | 2026/S40/5-vendredi-design-patterns-decorator.md
 - 2026-10-03 | Géographie & nature | Kawah Ijen, le volcan aux flammes bleues | 2026/S40/6-samedi-geographie-nature-kawah-ijen-flammes-bleues.md
 - 2026-10-03 | Architecture logicielle | Le pattern Strangler Fig | 2026/S40/6-samedi-architecture-strangler-fig.md
+- 2026-10-04 | Approfondissement | La dette de l'indépendance d'Haïti | 2026/S40/7-dimanche-approfondissement-dette-independance-haiti.md
+- 2026-10-04 | Approfondissement | Le pattern Strangler Fig | 2026/S40/7-dimanche-approfondissement-code-strangler-fig.md

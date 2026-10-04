@@ -12,3 +12,4 @@ Index des fiches cochées `- [x] 💛 Favori`. Ne contient que des liens vers le
 - 2026-09-22 | git bisect, la recherche dichotomique d'un bug | 2026/S39/2-mardi-outils-git-bisect.md
 - 2026-09-24 | Les Value Objects contre la primitive obsession | 2026/S39/4-jeudi-poo-value-objects-primitive-obsession.md
 - 2026-09-26 | CQRS (Command Query Responsibility Segregation) | 2026/S39/6-samedi-architecture-cqrs.md
+- 2026-10-03 | Le pattern Strangler Fig | 2026/S40/6-samedi-architecture-strangler-fig.md
