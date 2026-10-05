@@ -45,4 +45,4 @@ public record Point(int x, int y) {
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] 💛 Favori
