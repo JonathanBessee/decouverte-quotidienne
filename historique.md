@@ -43,3 +43,5 @@
 - 2026-10-04 | Approfondissement | Le pattern Strangler Fig | 2026/S40/7-dimanche-approfondissement-code-strangler-fig.md
 - 2026-10-05 | Histoire | La peste dansante de Strasbourg (1518) | 2026/S41/1-lundi-histoire-peste-dansante-strasbourg-1518.md
 - 2026-10-05 | Langage & écosystème | Les records en Java | 2026/S41/1-lundi-langage-java-records.md
+- 2026-10-06 | Sciences | Henrietta Lacks et les cellules HeLa | 2026/S41/2-mardi-sciences-henrietta-lacks-cellules-hela.md
+- 2026-10-06 | Outils | git cherry-pick | 2026/S41/2-mardi-outils-git-cherry-pick.md
