@@ -45,3 +45,5 @@
 - 2026-10-05 | Langage & écosystème | Les records en Java | 2026/S41/1-lundi-langage-java-records.md
 - 2026-10-06 | Sciences | Henrietta Lacks et les cellules HeLa | 2026/S41/2-mardi-sciences-henrietta-lacks-cellules-hela.md
 - 2026-10-06 | Outils | git cherry-pick | 2026/S41/2-mardi-outils-git-cherry-pick.md
+- 2026-10-07 | Société & économie | L'hyperinflation de la République de Weimar (1923) | 2026/S41/3-mercredi-societe-economie-hyperinflation-weimar-1923.md
+- 2026-10-07 | Éditeurs & environnements de dev | direnv | 2026/S41/3-mercredi-editeurs-direnv.md
