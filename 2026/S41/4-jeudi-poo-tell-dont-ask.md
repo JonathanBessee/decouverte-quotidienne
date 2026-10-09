@@ -44,4 +44,4 @@ Cherche dans ton propre code un endroit où tu appelles un getter puis fais un `
 
 ---
 - [ ] ⭐ Approfondir ce sujet dimanche
-- [ ] 💛 Favori
+- [x] 💛 Favori
