@@ -49,3 +49,5 @@
 - 2026-10-07 | Éditeurs & environnements de dev | direnv | 2026/S41/3-mercredi-editeurs-direnv.md
 - 2026-10-08 | Arts & culture | La restauration catastrophique de l'Ecce Homo de Borja | 2026/S41/4-jeudi-arts-culture-ecce-homo-borja.md
 - 2026-10-08 | Conception orientée objet | Le principe « Tell, Don't Ask » | 2026/S41/4-jeudi-poo-tell-dont-ask.md
+- 2026-10-09 | Philosophie & psychologie | L'expérience de Milgram sur l'obéissance | 2026/S41/5-vendredi-philosophie-psychologie-experience-milgram.md
+- 2026-10-09 | Design Patterns | Le pattern Factory Method | 2026/S41/5-vendredi-design-patterns-factory-method.md
