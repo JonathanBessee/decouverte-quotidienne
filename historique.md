@@ -51,3 +51,5 @@
 - 2026-10-08 | Conception orientée objet | Le principe « Tell, Don't Ask » | 2026/S41/4-jeudi-poo-tell-dont-ask.md
 - 2026-10-09 | Philosophie & psychologie | L'expérience de Milgram sur l'obéissance | 2026/S41/5-vendredi-philosophie-psychologie-experience-milgram.md
 - 2026-10-09 | Design Patterns | Le pattern Factory Method | 2026/S41/5-vendredi-design-patterns-factory-method.md
+- 2026-10-10 | Géographie & nature | Caño Cristales, la rivière aux cinq couleurs | 2026/S41/6-samedi-geographie-nature-cano-cristales.md
+- 2026-10-10 | Architecture logicielle | L'Event Sourcing | 2026/S41/6-samedi-architecture-event-sourcing.md

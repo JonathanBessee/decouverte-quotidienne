@@ -14,3 +14,4 @@ Index des fiches cochées `- [x] 💛 Favori`. Ne contient que des liens vers le
 - 2026-09-26 | CQRS (Command Query Responsibility Segregation) | 2026/S39/6-samedi-architecture-cqrs.md
 - 2026-10-03 | Le pattern Strangler Fig | 2026/S40/6-samedi-architecture-strangler-fig.md
 - 2026-10-05 | Les records en Java | 2026/S41/1-lundi-langage-java-records.md
+- 2026-10-08 | Le principe « Tell, Don't Ask » | 2026/S41/4-jeudi-poo-tell-dont-ask.md
