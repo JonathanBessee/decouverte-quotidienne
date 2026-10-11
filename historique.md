@@ -53,3 +53,5 @@
 - 2026-10-09 | Design Patterns | Le pattern Factory Method | 2026/S41/5-vendredi-design-patterns-factory-method.md
 - 2026-10-10 | Géographie & nature | Caño Cristales, la rivière aux cinq couleurs | 2026/S41/6-samedi-geographie-nature-cano-cristales.md
 - 2026-10-10 | Architecture logicielle | L'Event Sourcing | 2026/S41/6-samedi-architecture-event-sourcing.md
+- 2026-10-11 | Approfondissement | L'expérience de Milgram sur l'obéissance | 2026/S41/7-dimanche-approfondissement-experience-milgram.md
+- 2026-10-11 | Approfondissement | L'Event Sourcing | 2026/S41/7-dimanche-approfondissement-code-event-sourcing.md
