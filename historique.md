@@ -55,3 +55,5 @@
 - 2026-10-10 | Architecture logicielle | L'Event Sourcing | 2026/S41/6-samedi-architecture-event-sourcing.md
 - 2026-10-11 | Approfondissement | L'expérience de Milgram sur l'obéissance | 2026/S41/7-dimanche-approfondissement-experience-milgram.md
 - 2026-10-11 | Approfondissement | L'Event Sourcing | 2026/S41/7-dimanche-approfondissement-code-event-sourcing.md
+- 2026-10-12 | Histoire | L'opération Mincemeat | 2026/S42/1-lundi-histoire-operation-mincemeat.md
+- 2026-10-12 | Langage & écosystème | Les types génériques (generics) en TypeScript | 2026/S42/1-lundi-langage-typescript-generics.md
