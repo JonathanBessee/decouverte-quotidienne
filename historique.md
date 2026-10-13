@@ -57,3 +57,5 @@
 - 2026-10-11 | Approfondissement | L'Event Sourcing | 2026/S41/7-dimanche-approfondissement-code-event-sourcing.md
 - 2026-10-12 | Histoire | L'opération Mincemeat | 2026/S42/1-lundi-histoire-operation-mincemeat.md
 - 2026-10-12 | Langage & écosystème | Les types génériques (generics) en TypeScript | 2026/S42/1-lundi-langage-typescript-generics.md
+- 2026-10-13 | Sciences | Ignace Semmelweis et le lavage des mains | 2026/S42/2-mardi-sciences-semmelweis-lavage-mains.md
+- 2026-10-13 | Outils | ripgrep (rg) | 2026/S42/2-mardi-outils-ripgrep.md
