@@ -59,3 +59,5 @@
 - 2026-10-12 | Langage & écosystème | Les types génériques (generics) en TypeScript | 2026/S42/1-lundi-langage-typescript-generics.md
 - 2026-10-13 | Sciences | Ignace Semmelweis et le lavage des mains | 2026/S42/2-mardi-sciences-semmelweis-lavage-mains.md
 - 2026-10-13 | Outils | ripgrep (rg) | 2026/S42/2-mardi-outils-ripgrep.md
+- 2026-10-14 | Société & économie | Le salaire, ou le sel des légionnaires romains | 2026/S42/3-mercredi-societe-economie-salaire-sel-romains.md
+- 2026-10-14 | Éditeurs & environnements de dev | EditorConfig | 2026/S42/3-mercredi-editeurs-editorconfig.md
