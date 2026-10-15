@@ -61,3 +61,5 @@
 - 2026-10-13 | Outils | ripgrep (rg) | 2026/S42/2-mardi-outils-ripgrep.md
 - 2026-10-14 | Société & économie | Le salaire, ou le sel des légionnaires romains | 2026/S42/3-mercredi-societe-economie-salaire-sel-romains.md
 - 2026-10-14 | Éditeurs & environnements de dev | EditorConfig | 2026/S42/3-mercredi-editeurs-editorconfig.md
+- 2026-10-15 | Arts & culture | Le vol de la Joconde | 2026/S42/4-jeudi-arts-culture-vol-joconde-1911.md
+- 2026-10-15 | Conception orientée objet | Le principe de responsabilité unique (SRP) | 2026/S42/4-jeudi-poo-single-responsibility-principle.md
