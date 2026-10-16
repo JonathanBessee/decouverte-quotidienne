@@ -63,3 +63,5 @@
 - 2026-10-14 | Éditeurs & environnements de dev | EditorConfig | 2026/S42/3-mercredi-editeurs-editorconfig.md
 - 2026-10-15 | Arts & culture | Le vol de la Joconde | 2026/S42/4-jeudi-arts-culture-vol-joconde-1911.md
 - 2026-10-15 | Conception orientée objet | Le principe de responsabilité unique (SRP) | 2026/S42/4-jeudi-poo-single-responsibility-principle.md
+- 2026-10-16 | Philosophie & psychologie | L'expérience de conformité de Solomon Asch | 2026/S42/5-vendredi-philosophie-psychologie-experience-asch.md
+- 2026-10-16 | Design Patterns | Le pattern Builder | 2026/S42/5-vendredi-design-patterns-builder.md
