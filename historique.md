@@ -67,3 +67,5 @@
 - 2026-10-16 | Design Patterns | Le pattern Builder | 2026/S42/5-vendredi-design-patterns-builder.md
 - 2026-10-17 | Géographie & nature | Pando, le plus grand organisme vivant du monde | 2026/S42/6-samedi-geographie-nature-pando.md
 - 2026-10-17 | Architecture logicielle | Le pattern Saga | 2026/S42/6-samedi-architecture-saga.md
+- 2026-10-18 | Approfondissement | L'opération Mincemeat | 2026/S42/7-dimanche-approfondissement-operation-mincemeat.md
+- 2026-10-18 | Approfondissement | Le pattern Saga | 2026/S42/7-dimanche-approfondissement-code-saga.md
