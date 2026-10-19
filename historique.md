@@ -69,3 +69,5 @@
 - 2026-10-17 | Architecture logicielle | Le pattern Saga | 2026/S42/6-samedi-architecture-saga.md
 - 2026-10-18 | Approfondissement | L'opération Mincemeat | 2026/S42/7-dimanche-approfondissement-operation-mincemeat.md
 - 2026-10-18 | Approfondissement | Le pattern Saga | 2026/S42/7-dimanche-approfondissement-code-saga.md
+- 2026-10-19 | Histoire | La guerre du football (Salvador-Honduras, 1969) | 2026/S43/1-lundi-histoire-guerre-du-football-1969.md
+- 2026-10-19 | Langage & écosystème | Les context managers Python et le mot-clé `with` | 2026/S43/1-lundi-langage-python-context-managers.md
