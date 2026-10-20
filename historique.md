@@ -71,3 +71,5 @@
 - 2026-10-18 | Approfondissement | Le pattern Saga | 2026/S42/7-dimanche-approfondissement-code-saga.md
 - 2026-10-19 | Histoire | La guerre du football (Salvador-Honduras, 1969) | 2026/S43/1-lundi-histoire-guerre-du-football-1969.md
 - 2026-10-19 | Langage & écosystème | Les context managers Python et le mot-clé `with` | 2026/S43/1-lundi-langage-python-context-managers.md
+- 2026-10-20 | Sciences | Rosalind Franklin et la structure de l'ADN | 2026/S43/2-mardi-sciences-rosalind-franklin-adn.md
+- 2026-10-20 | Outils | jq | 2026/S43/2-mardi-outils-jq.md
