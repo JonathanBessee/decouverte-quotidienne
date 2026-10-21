@@ -73,3 +73,5 @@
 - 2026-10-19 | Langage & écosystème | Les context managers Python et le mot-clé `with` | 2026/S43/1-lundi-langage-python-context-managers.md
 - 2026-10-20 | Sciences | Rosalind Franklin et la structure de l'ADN | 2026/S43/2-mardi-sciences-rosalind-franklin-adn.md
 - 2026-10-20 | Outils | jq | 2026/S43/2-mardi-outils-jq.md
+- 2026-10-21 | Société & économie | La Grande Famine irlandaise et le paradoxe des exportations | 2026/S43/3-mercredi-societe-economie-grande-famine-irlandaise.md
+- 2026-10-21 | Éditeurs & environnements de dev | Zellij | 2026/S43/3-mercredi-editeurs-zellij.md
