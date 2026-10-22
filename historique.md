@@ -75,3 +75,5 @@
 - 2026-10-20 | Outils | jq | 2026/S43/2-mardi-outils-jq.md
 - 2026-10-21 | Société & économie | La Grande Famine irlandaise et le paradoxe des exportations | 2026/S43/3-mercredi-societe-economie-grande-famine-irlandaise.md
 - 2026-10-21 | Éditeurs & environnements de dev | Zellij | 2026/S43/3-mercredi-editeurs-zellij.md
+- 2026-10-22 | Arts & culture | Han van Meegeren et les faux Vermeer | 2026/S43/4-jeudi-arts-culture-han-van-meegeren-faux-vermeer.md
+- 2026-10-22 | Conception orientée objet | Le principe Ouvert/Fermé (Open/Closed Principle) | 2026/S43/4-jeudi-poo-open-closed-principle.md
