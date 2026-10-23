@@ -77,3 +77,5 @@
 - 2026-10-21 | Éditeurs & environnements de dev | Zellij | 2026/S43/3-mercredi-editeurs-zellij.md
 - 2026-10-22 | Arts & culture | Han van Meegeren et les faux Vermeer | 2026/S43/4-jeudi-arts-culture-han-van-meegeren-faux-vermeer.md
 - 2026-10-22 | Conception orientée objet | Le principe Ouvert/Fermé (Open/Closed Principle) | 2026/S43/4-jeudi-poo-open-closed-principle.md
+- 2026-10-23 | Philosophie & psychologie | L'expérience de la prison de Stanford | 2026/S43/5-vendredi-philosophie-psychologie-experience-stanford.md
+- 2026-10-23 | Design Patterns | Le pattern Adapter | 2026/S43/5-vendredi-design-patterns-adapter.md
