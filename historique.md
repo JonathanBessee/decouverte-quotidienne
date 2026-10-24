@@ -79,3 +79,5 @@
 - 2026-10-22 | Conception orientée objet | Le principe Ouvert/Fermé (Open/Closed Principle) | 2026/S43/4-jeudi-poo-open-closed-principle.md
 - 2026-10-23 | Philosophie & psychologie | L'expérience de la prison de Stanford | 2026/S43/5-vendredi-philosophie-psychologie-experience-stanford.md
 - 2026-10-23 | Design Patterns | Le pattern Adapter | 2026/S43/5-vendredi-design-patterns-adapter.md
+- 2026-10-24 | Géographie & nature | La grotte des cristaux géants de Naica | 2026/S43/6-samedi-geographie-nature-grotte-naica.md
+- 2026-10-24 | Architecture logicielle | Le pattern Circuit Breaker | 2026/S43/6-samedi-architecture-circuit-breaker.md
