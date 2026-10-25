@@ -81,3 +81,5 @@
 - 2026-10-23 | Design Patterns | Le pattern Adapter | 2026/S43/5-vendredi-design-patterns-adapter.md
 - 2026-10-24 | Géographie & nature | La grotte des cristaux géants de Naica | 2026/S43/6-samedi-geographie-nature-grotte-naica.md
 - 2026-10-24 | Architecture logicielle | Le pattern Circuit Breaker | 2026/S43/6-samedi-architecture-circuit-breaker.md
+- 2026-10-25 | Approfondissement | Rosalind Franklin et la structure de l'ADN | 2026/S43/7-dimanche-approfondissement-rosalind-franklin.md
+- 2026-10-25 | Approfondissement | Le pattern Circuit Breaker | 2026/S43/7-dimanche-approfondissement-code-circuit-breaker.md
