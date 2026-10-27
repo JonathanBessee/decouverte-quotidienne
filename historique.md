@@ -85,3 +85,5 @@
 - 2026-10-25 | Approfondissement | Le pattern Circuit Breaker | 2026/S43/7-dimanche-approfondissement-code-circuit-breaker.md
 - 2026-10-26 | Histoire | Le télégramme Zimmermann | 2026/S44/1-lundi-histoire-telegramme-zimmermann.md
 - 2026-10-26 | Langage & écosystème | Les traits en Rust | 2026/S44/1-lundi-langage-rust-traits.md
+- 2026-10-27 | Sciences | Alfred Wegener et la dérive des continents | 2026/S44/2-mardi-sciences-wegener-derive-continents.md
+- 2026-10-27 | Outils | fzf | 2026/S44/2-mardi-outils-fzf.md
