@@ -87,3 +87,5 @@
 - 2026-10-26 | Langage & écosystème | Les traits en Rust | 2026/S44/1-lundi-langage-rust-traits.md
 - 2026-10-27 | Sciences | Alfred Wegener et la dérive des continents | 2026/S44/2-mardi-sciences-wegener-derive-continents.md
 - 2026-10-27 | Outils | fzf | 2026/S44/2-mardi-outils-fzf.md
+- 2026-10-28 | Société & économie | Les emprunts russes et la ruine des petits épargnants français | 2026/S44/3-mercredi-societe-economie-emprunts-russes.md
+- 2026-10-28 | Éditeurs & environnements de dev | asdf | 2026/S44/3-mercredi-editeurs-asdf.md
