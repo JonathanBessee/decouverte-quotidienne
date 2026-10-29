@@ -89,3 +89,5 @@
 - 2026-10-27 | Outils | fzf | 2026/S44/2-mardi-outils-fzf.md
 - 2026-10-28 | Société & économie | Les emprunts russes et la ruine des petits épargnants français | 2026/S44/3-mercredi-societe-economie-emprunts-russes.md
 - 2026-10-28 | Éditeurs & environnements de dev | asdf | 2026/S44/3-mercredi-editeurs-asdf.md
+- 2026-10-29 | Arts & culture | Le scandale du Déjeuner sur l'herbe de Manet | 2026/S44/4-jeudi-arts-culture-dejeuner-sur-herbe-manet.md
+- 2026-10-29 | Conception orientée objet | Le principe de substitution de Liskov (LSP) | 2026/S44/4-jeudi-poo-liskov-substitution-principle.md
