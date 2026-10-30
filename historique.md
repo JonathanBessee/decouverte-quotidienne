@@ -91,3 +91,5 @@
 - 2026-10-28 | Éditeurs & environnements de dev | asdf | 2026/S44/3-mercredi-editeurs-asdf.md
 - 2026-10-29 | Arts & culture | Le scandale du Déjeuner sur l'herbe de Manet | 2026/S44/4-jeudi-arts-culture-dejeuner-sur-herbe-manet.md
 - 2026-10-29 | Conception orientée objet | Le principe de substitution de Liskov (LSP) | 2026/S44/4-jeudi-poo-liskov-substitution-principle.md
+- 2026-10-30 | Philosophie & psychologie | Kitty Genovese et l'effet du témoin | 2026/S44/5-vendredi-philosophie-psychologie-kitty-genovese.md
+- 2026-10-30 | Design Patterns | Le pattern Command | 2026/S44/5-vendredi-design-patterns-command.md
