@@ -93,3 +93,5 @@
 - 2026-10-29 | Conception orientée objet | Le principe de substitution de Liskov (LSP) | 2026/S44/4-jeudi-poo-liskov-substitution-principle.md
 - 2026-10-30 | Philosophie & psychologie | Kitty Genovese et l'effet du témoin | 2026/S44/5-vendredi-philosophie-psychologie-kitty-genovese.md
 - 2026-10-30 | Design Patterns | Le pattern Command | 2026/S44/5-vendredi-design-patterns-command.md
+- 2026-10-31 | Géographie & nature | Le lac Natron | 2026/S44/6-samedi-geographie-nature-lac-natron.md
+- 2026-10-31 | Architecture logicielle | Le Domain-Driven Design et les Bounded Contexts | 2026/S44/6-samedi-architecture-ddd-bounded-contexts.md
