@@ -97,3 +97,5 @@
 - 2026-10-31 | Architecture logicielle | Le Domain-Driven Design et les Bounded Contexts | 2026/S44/6-samedi-architecture-ddd-bounded-contexts.md
 - 2026-11-01 | Approfondissement | Alfred Wegener et la dérive des continents | 2026/S44/7-dimanche-approfondissement-wegener-derive-continents.md
 - 2026-11-01 | Approfondissement | Le Domain-Driven Design et les Bounded Contexts | 2026/S44/7-dimanche-approfondissement-code-ddd-bounded-contexts.md
+- 2026-11-02 | Histoire | Le naufrage de la Méduse | 2026/S45/1-lundi-histoire-naufrage-meduse.md
+- 2026-11-02 | Langage & écosystème | Les pointeurs de fonctions et les callbacks en C | 2026/S45/1-lundi-langage-c-pointeurs-fonctions.md
