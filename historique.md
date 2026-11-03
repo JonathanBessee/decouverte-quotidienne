@@ -99,3 +99,5 @@
 - 2026-11-01 | Approfondissement | Le Domain-Driven Design et les Bounded Contexts | 2026/S44/7-dimanche-approfondissement-code-ddd-bounded-contexts.md
 - 2026-11-02 | Histoire | Le naufrage de la Méduse | 2026/S45/1-lundi-histoire-naufrage-meduse.md
 - 2026-11-02 | Langage & écosystème | Les pointeurs de fonctions et les callbacks en C | 2026/S45/1-lundi-langage-c-pointeurs-fonctions.md
+- 2026-11-03 | Sciences | La découverte du graphène | 2026/S45/2-mardi-sciences-decouverte-graphene.md
+- 2026-11-03 | Outils | zoxide | 2026/S45/2-mardi-outils-zoxide.md
