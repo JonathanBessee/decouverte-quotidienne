@@ -101,3 +101,5 @@
 - 2026-11-02 | Langage & écosystème | Les pointeurs de fonctions et les callbacks en C | 2026/S45/1-lundi-langage-c-pointeurs-fonctions.md
 - 2026-11-03 | Sciences | La découverte du graphène | 2026/S45/2-mardi-sciences-decouverte-graphene.md
 - 2026-11-03 | Outils | zoxide | 2026/S45/2-mardi-outils-zoxide.md
+- 2026-11-04 | Société & économie | Mincome, l'expérience canadienne de revenu minimum garanti | 2026/S45/3-mercredi-societe-economie-mincome-manitoba.md
+- 2026-11-04 | Éditeurs & environnements de dev | lazygit | 2026/S45/3-mercredi-editeurs-lazygit.md
