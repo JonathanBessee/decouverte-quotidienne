@@ -103,3 +103,5 @@
 - 2026-11-03 | Outils | zoxide | 2026/S45/2-mardi-outils-zoxide.md
 - 2026-11-04 | Société & économie | Mincome, l'expérience canadienne de revenu minimum garanti | 2026/S45/3-mercredi-societe-economie-mincome-manitoba.md
 - 2026-11-04 | Éditeurs & environnements de dev | lazygit | 2026/S45/3-mercredi-editeurs-lazygit.md
+- 2026-11-05 | Arts & culture | Le vol du Caravage à Palerme | 2026/S45/4-jeudi-arts-culture-vol-caravage-palerme.md
+- 2026-11-05 | Conception orientée objet | Le principe d'inversion des dépendances (DIP) | 2026/S45/4-jeudi-poo-dependency-inversion-principle.md
