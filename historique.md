@@ -105,3 +105,5 @@
 - 2026-11-04 | Éditeurs & environnements de dev | lazygit | 2026/S45/3-mercredi-editeurs-lazygit.md
 - 2026-11-05 | Arts & culture | Le vol du Caravage à Palerme | 2026/S45/4-jeudi-arts-culture-vol-caravage-palerme.md
 - 2026-11-05 | Conception orientée objet | Le principe d'inversion des dépendances (DIP) | 2026/S45/4-jeudi-poo-dependency-inversion-principle.md
+- 2026-11-06 | Philosophie & psychologie | L'expérience du gorille invisible | 2026/S45/5-vendredi-philosophie-psychologie-gorille-invisible.md
+- 2026-11-06 | Design Patterns | Le pattern State | 2026/S45/5-vendredi-design-patterns-state.md
