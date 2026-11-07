@@ -107,3 +107,5 @@
 - 2026-11-05 | Conception orientée objet | Le principe d'inversion des dépendances (DIP) | 2026/S45/4-jeudi-poo-dependency-inversion-principle.md
 - 2026-11-06 | Philosophie & psychologie | L'expérience du gorille invisible | 2026/S45/5-vendredi-philosophie-psychologie-gorille-invisible.md
 - 2026-11-06 | Design Patterns | Le pattern State | 2026/S45/5-vendredi-design-patterns-state.md
+- 2026-11-07 | Géographie & nature | Socotra, l'île aux dragonniers | 2026/S45/6-samedi-geographie-nature-socotra.md
+- 2026-11-07 | Architecture logicielle | Le pattern Outbox (Transactional Outbox) | 2026/S45/6-samedi-architecture-outbox.md
