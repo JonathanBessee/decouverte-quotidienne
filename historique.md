@@ -109,3 +109,5 @@
 - 2026-11-06 | Design Patterns | Le pattern State | 2026/S45/5-vendredi-design-patterns-state.md
 - 2026-11-07 | Géographie & nature | Socotra, l'île aux dragonniers | 2026/S45/6-samedi-geographie-nature-socotra.md
 - 2026-11-07 | Architecture logicielle | Le pattern Outbox (Transactional Outbox) | 2026/S45/6-samedi-architecture-outbox.md
+- 2026-11-08 | Approfondissement | L'expérience du gorille invisible et la cécité d'inattention | 2026/S45/7-dimanche-approfondissement-gorille-invisible.md
+- 2026-11-08 | Approfondissement | Le pattern Outbox (Transactional Outbox) | 2026/S45/7-dimanche-approfondissement-code-pattern-outbox.md
