@@ -111,3 +111,5 @@
 - 2026-11-07 | Architecture logicielle | Le pattern Outbox (Transactional Outbox) | 2026/S45/6-samedi-architecture-outbox.md
 - 2026-11-08 | Approfondissement | L'expérience du gorille invisible et la cécité d'inattention | 2026/S45/7-dimanche-approfondissement-gorille-invisible.md
 - 2026-11-08 | Approfondissement | Le pattern Outbox (Transactional Outbox) | 2026/S45/7-dimanche-approfondissement-code-pattern-outbox.md
+- 2026-11-09 | Histoire | L'affaire du collier de la reine | 2026/S46/1-lundi-histoire-collier-de-la-reine.md
+- 2026-11-09 | Langage & écosystème | Les Virtual Threads (Project Loom) | 2026/S46/1-lundi-langage-java-virtual-threads.md
