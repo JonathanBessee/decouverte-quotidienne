@@ -115,3 +115,5 @@
 - 2026-11-09 | Langage & écosystème | Les Virtual Threads (Project Loom) | 2026/S46/1-lundi-langage-java-virtual-threads.md
 - 2026-11-10 | Sciences | La découverte de la pénicilline | 2026/S46/2-mardi-sciences-decouverte-penicilline.md
 - 2026-11-10 | Outils | bat | 2026/S46/2-mardi-outils-bat.md
+- 2026-11-11 | Société & économie | Le corralito argentin | 2026/S46/3-mercredi-societe-economie-corralito-argentin.md
+- 2026-11-11 | Éditeurs & environnements de dev | Starship | 2026/S46/3-mercredi-editeurs-starship.md
