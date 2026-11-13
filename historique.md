@@ -119,3 +119,5 @@
 - 2026-11-11 | Éditeurs & environnements de dev | Starship | 2026/S46/3-mercredi-editeurs-starship.md
 - 2026-11-12 | Arts & culture | « Rhythm 0 » de Marina Abramović | 2026/S46/4-jeudi-arts-culture-rhythm-0-abramovic.md
 - 2026-11-12 | Conception orientée objet | Le principe de segrégation des interfaces (ISP) | 2026/S46/4-jeudi-poo-interface-segregation-principle.md
+- 2026-11-13 | Philosophie & psychologie | L'expérience du Petit Albert | 2026/S46/5-vendredi-philosophie-psychologie-petit-albert.md
+- 2026-11-13 | Design Patterns | Le pattern Template Method | 2026/S46/5-vendredi-design-patterns-template-method.md
