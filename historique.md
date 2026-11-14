@@ -121,3 +121,5 @@
 - 2026-11-12 | Conception orientée objet | Le principe de segrégation des interfaces (ISP) | 2026/S46/4-jeudi-poo-interface-segregation-principle.md
 - 2026-11-13 | Philosophie & psychologie | L'expérience du Petit Albert | 2026/S46/5-vendredi-philosophie-psychologie-petit-albert.md
 - 2026-11-13 | Design Patterns | Le pattern Template Method | 2026/S46/5-vendredi-design-patterns-template-method.md
+- 2026-11-14 | Géographie & nature | La Chaussée des Géants | 2026/S46/6-samedi-geographie-nature-chaussee-des-geants.md
+- 2026-11-14 | Architecture logicielle | Le pattern Sidecar | 2026/S46/6-samedi-architecture-sidecar.md
