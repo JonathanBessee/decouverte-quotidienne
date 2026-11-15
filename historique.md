@@ -123,3 +123,5 @@
 - 2026-11-13 | Design Patterns | Le pattern Template Method | 2026/S46/5-vendredi-design-patterns-template-method.md
 - 2026-11-14 | Géographie & nature | La Chaussée des Géants | 2026/S46/6-samedi-geographie-nature-chaussee-des-geants.md
 - 2026-11-14 | Architecture logicielle | Le pattern Sidecar | 2026/S46/6-samedi-architecture-sidecar.md
+- 2026-11-15 | Approfondissement | La découverte de la pénicilline | 2026/S46/7-dimanche-approfondissement-penicilline.md
+- 2026-11-15 | Approfondissement | Le pattern Sidecar et les service mesh | 2026/S46/7-dimanche-approfondissement-code-sidecar-service-mesh.md
