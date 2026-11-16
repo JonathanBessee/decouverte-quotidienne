@@ -125,3 +125,5 @@
 - 2026-11-14 | Architecture logicielle | Le pattern Sidecar | 2026/S46/6-samedi-architecture-sidecar.md
 - 2026-11-15 | Approfondissement | La découverte de la pénicilline | 2026/S46/7-dimanche-approfondissement-penicilline.md
 - 2026-11-15 | Approfondissement | Le pattern Sidecar et les service mesh | 2026/S46/7-dimanche-approfondissement-code-sidecar-service-mesh.md
+- 2026-11-16 | Histoire | Le vol du cercueil de Charlie Chaplin | 2026/S47/1-lundi-histoire-vol-cercueil-chaplin.md
+- 2026-11-16 | Langage & écosystème | La Composition API de Vue.js | 2026/S47/1-lundi-langage-typescript-vue-composition-api.md
