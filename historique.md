@@ -127,3 +127,5 @@
 - 2026-11-15 | Approfondissement | Le pattern Sidecar et les service mesh | 2026/S46/7-dimanche-approfondissement-code-sidecar-service-mesh.md
 - 2026-11-16 | Histoire | Le vol du cercueil de Charlie Chaplin | 2026/S47/1-lundi-histoire-vol-cercueil-chaplin.md
 - 2026-11-16 | Langage & écosystème | La Composition API de Vue.js | 2026/S47/1-lundi-langage-typescript-vue-composition-api.md
+- 2026-11-17 | Sciences | La découverte des rayons X | 2026/S47/2-mardi-sciences-decouverte-rayons-x.md
+- 2026-11-17 | Outils | fd | 2026/S47/2-mardi-outils-fd.md
