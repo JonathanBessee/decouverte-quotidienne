@@ -131,3 +131,5 @@
 - 2026-11-17 | Outils | fd | 2026/S47/2-mardi-outils-fd.md
 - 2026-11-18 | Société & économie | La panique bancaire de 1907 | 2026/S47/3-mercredi-societe-economie-panique-bancaire-1907.md
 - 2026-11-18 | Éditeurs & environnements de dev | chezmoi | 2026/S47/3-mercredi-editeurs-chezmoi.md
+- 2026-11-19 | Arts & culture | La fresque détruite de Diego Rivera au Rockefeller Center | 2026/S47/4-jeudi-arts-culture-fresque-rivera-rockefeller.md
+- 2026-11-19 | Conception orientée objet | L'anti-pattern du modèle de domaine anémique | 2026/S47/4-jeudi-poo-anemic-domain-model.md
