@@ -133,3 +133,5 @@
 - 2026-11-18 | Éditeurs & environnements de dev | chezmoi | 2026/S47/3-mercredi-editeurs-chezmoi.md
 - 2026-11-19 | Arts & culture | La fresque détruite de Diego Rivera au Rockefeller Center | 2026/S47/4-jeudi-arts-culture-fresque-rivera-rockefeller.md
 - 2026-11-19 | Conception orientée objet | L'anti-pattern du modèle de domaine anémique | 2026/S47/4-jeudi-poo-anemic-domain-model.md
+- 2026-11-20 | Philosophie & psychologie | L'expérience de la grotte des voleurs | 2026/S47/5-vendredi-philosophie-psychologie-robbers-cave.md
+- 2026-11-20 | Design Patterns | Le pattern Facade | 2026/S47/5-vendredi-design-patterns-facade.md
