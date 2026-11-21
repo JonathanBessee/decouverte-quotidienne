@@ -135,3 +135,5 @@
 - 2026-11-19 | Conception orientée objet | L'anti-pattern du modèle de domaine anémique | 2026/S47/4-jeudi-poo-anemic-domain-model.md
 - 2026-11-20 | Philosophie & psychologie | L'expérience de la grotte des voleurs | 2026/S47/5-vendredi-philosophie-psychologie-robbers-cave.md
 - 2026-11-20 | Design Patterns | Le pattern Facade | 2026/S47/5-vendredi-design-patterns-facade.md
+- 2026-11-21 | Géographie & nature | Le Salar de Uyuni | 2026/S47/6-samedi-geographie-nature-salar-de-uyuni.md
+- 2026-11-21 | Architecture logicielle | Le pattern API Gateway | 2026/S47/6-samedi-architecture-api-gateway.md
