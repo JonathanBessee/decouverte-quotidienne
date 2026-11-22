@@ -137,3 +137,5 @@
 - 2026-11-20 | Design Patterns | Le pattern Facade | 2026/S47/5-vendredi-design-patterns-facade.md
 - 2026-11-21 | Géographie & nature | Le Salar de Uyuni | 2026/S47/6-samedi-geographie-nature-salar-de-uyuni.md
 - 2026-11-21 | Architecture logicielle | Le pattern API Gateway | 2026/S47/6-samedi-architecture-api-gateway.md
+- 2026-11-22 | Approfondissement | L'expérience de la grotte des voleurs | 2026/S47/7-dimanche-approfondissement-robbers-cave.md
+- 2026-11-22 | Approfondissement | Le pattern API Gateway | 2026/S47/7-dimanche-approfondissement-code-api-gateway.md
