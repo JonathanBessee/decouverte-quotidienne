@@ -139,3 +139,5 @@
 - 2026-11-21 | Architecture logicielle | Le pattern API Gateway | 2026/S47/6-samedi-architecture-api-gateway.md
 - 2026-11-22 | Approfondissement | L'expérience de la grotte des voleurs | 2026/S47/7-dimanche-approfondissement-robbers-cave.md
 - 2026-11-22 | Approfondissement | Le pattern API Gateway | 2026/S47/7-dimanche-approfondissement-code-api-gateway.md
+- 2026-11-23 | Histoire | La « malédiction de Toutânkhamon » | 2026/S48/1-lundi-histoire-malediction-toutankhamon.md
+- 2026-11-23 | Langage & écosystème | Le pattern matching structurel (match/case) | 2026/S48/1-lundi-langage-python-pattern-matching.md
