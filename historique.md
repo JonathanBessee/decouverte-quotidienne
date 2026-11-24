@@ -141,3 +141,5 @@
 - 2026-11-22 | Approfondissement | Le pattern API Gateway | 2026/S47/7-dimanche-approfondissement-code-api-gateway.md
 - 2026-11-23 | Histoire | La « malédiction de Toutânkhamon » | 2026/S48/1-lundi-histoire-malediction-toutankhamon.md
 - 2026-11-23 | Langage & écosystème | Le pattern matching structurel (match/case) | 2026/S48/1-lundi-langage-python-pattern-matching.md
+- 2026-11-24 | Sciences | La découverte de l'insuline | 2026/S48/2-mardi-sciences-decouverte-insuline.md
+- 2026-11-24 | Outils | HTTPie | 2026/S48/2-mardi-outils-httpie.md
