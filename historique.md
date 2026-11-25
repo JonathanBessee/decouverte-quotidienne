@@ -143,3 +143,5 @@
 - 2026-11-23 | Langage & écosystème | Le pattern matching structurel (match/case) | 2026/S48/1-lundi-langage-python-pattern-matching.md
 - 2026-11-24 | Sciences | La découverte de l'insuline | 2026/S48/2-mardi-sciences-decouverte-insuline.md
 - 2026-11-24 | Outils | HTTPie | 2026/S48/2-mardi-outils-httpie.md
+- 2026-11-25 | Société & économie | La ruée vers l'or de Californie | 2026/S48/3-mercredi-societe-economie-ruee-vers-or-californie.md
+- 2026-11-25 | Éditeurs & environnements de dev | Neovim et lazy.nvim | 2026/S48/3-mercredi-editeurs-neovim-lazynvim.md
