@@ -145,3 +145,5 @@
 - 2026-11-24 | Outils | HTTPie | 2026/S48/2-mardi-outils-httpie.md
 - 2026-11-25 | Société & économie | La ruée vers l'or de Californie | 2026/S48/3-mercredi-societe-economie-ruee-vers-or-californie.md
 - 2026-11-25 | Éditeurs & environnements de dev | Neovim et lazy.nvim | 2026/S48/3-mercredi-editeurs-neovim-lazynvim.md
+- 2026-11-26 | Arts & culture | « 4'33" » de John Cage | 2026/S48/4-jeudi-arts-culture-4-33-john-cage.md
+- 2026-11-26 | Conception orientée objet | L'immutabilité des objets | 2026/S48/4-jeudi-poo-immutabilite-objets.md
