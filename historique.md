@@ -147,3 +147,5 @@
 - 2026-11-25 | Éditeurs & environnements de dev | Neovim et lazy.nvim | 2026/S48/3-mercredi-editeurs-neovim-lazynvim.md
 - 2026-11-26 | Arts & culture | « 4'33" » de John Cage | 2026/S48/4-jeudi-arts-culture-4-33-john-cage.md
 - 2026-11-26 | Conception orientée objet | L'immutabilité des objets | 2026/S48/4-jeudi-poo-immutabilite-objets.md
+- 2026-11-27 | Philosophie & psychologie | L'expérience du marshmallow | 2026/S48/5-vendredi-philosophie-psychologie-test-marshmallow.md
+- 2026-11-27 | Design Patterns | Le pattern Proxy | 2026/S48/5-vendredi-design-patterns-proxy.md
