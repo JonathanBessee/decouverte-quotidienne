@@ -149,3 +149,5 @@
 - 2026-11-26 | Conception orientée objet | L'immutabilité des objets | 2026/S48/4-jeudi-poo-immutabilite-objets.md
 - 2026-11-27 | Philosophie & psychologie | L'expérience du marshmallow | 2026/S48/5-vendredi-philosophie-psychologie-test-marshmallow.md
 - 2026-11-27 | Design Patterns | Le pattern Proxy | 2026/S48/5-vendredi-design-patterns-proxy.md
+- 2026-11-28 | Géographie & nature | Le Danakil, l'un des endroits les plus hostiles de la Terre | 2026/S48/6-samedi-geographie-nature-danakil.md
+- 2026-11-28 | Architecture logicielle | Le pattern Backend for Frontend (BFF) | 2026/S48/6-samedi-architecture-backend-for-frontend.md
