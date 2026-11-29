@@ -151,3 +151,5 @@
 - 2026-11-27 | Design Patterns | Le pattern Proxy | 2026/S48/5-vendredi-design-patterns-proxy.md
 - 2026-11-28 | Géographie & nature | Le Danakil, l'un des endroits les plus hostiles de la Terre | 2026/S48/6-samedi-geographie-nature-danakil.md
 - 2026-11-28 | Architecture logicielle | Le pattern Backend for Frontend (BFF) | 2026/S48/6-samedi-architecture-backend-for-frontend.md
+- 2026-11-29 | Approfondissement | La découverte de l'insuline | 2026/S48/7-dimanche-approfondissement-insuline.md
+- 2026-11-29 | Approfondissement | Le pattern Backend for Frontend (BFF) | 2026/S48/7-dimanche-approfondissement-code-backend-for-frontend.md
