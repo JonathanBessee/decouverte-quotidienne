@@ -153,3 +153,5 @@
 - 2026-11-28 | Architecture logicielle | Le pattern Backend for Frontend (BFF) | 2026/S48/6-samedi-architecture-backend-for-frontend.md
 - 2026-11-29 | Approfondissement | La découverte de l'insuline | 2026/S48/7-dimanche-approfondissement-insuline.md
 - 2026-11-29 | Approfondissement | Le pattern Backend for Frontend (BFF) | 2026/S48/7-dimanche-approfondissement-code-backend-for-frontend.md
+- 2026-11-30 | Histoire | Le scandale de Panama | 2026/S49/1-lundi-histoire-scandale-panama.md
+- 2026-11-30 | Langage & écosystème | Les smart pointers Box, Rc et Arc | 2026/S49/1-lundi-langage-rust-smart-pointers.md
