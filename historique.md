@@ -155,3 +155,5 @@
 - 2026-11-29 | Approfondissement | Le pattern Backend for Frontend (BFF) | 2026/S48/7-dimanche-approfondissement-code-backend-for-frontend.md
 - 2026-11-30 | Histoire | Le scandale de Panama | 2026/S49/1-lundi-histoire-scandale-panama.md
 - 2026-11-30 | Langage & écosystème | Les smart pointers Box, Rc et Arc | 2026/S49/1-lundi-langage-rust-smart-pointers.md
+- 2026-12-01 | Sciences | Barry Marshall et la bactérie des ulcères (Helicobacter pylori) | 2026/S49/2-mardi-sciences-marshall-helicobacter-pylori.md
+- 2026-12-01 | Outils | tmux, le multiplexeur de terminal | 2026/S49/2-mardi-outils-tmux.md
