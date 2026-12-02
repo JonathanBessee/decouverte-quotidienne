@@ -157,3 +157,5 @@
 - 2026-11-30 | Langage & écosystème | Les smart pointers Box, Rc et Arc | 2026/S49/1-lundi-langage-rust-smart-pointers.md
 - 2026-12-01 | Sciences | Barry Marshall et la bactérie des ulcères (Helicobacter pylori) | 2026/S49/2-mardi-sciences-marshall-helicobacter-pylori.md
 - 2026-12-01 | Outils | tmux, le multiplexeur de terminal | 2026/S49/2-mardi-outils-tmux.md
+- 2026-12-02 | Société & économie | Ivar Kreuger, le « roi des allumettes » | 2026/S49/3-mercredi-societe-economie-ivar-kreuger-roi-allumettes.md
+- 2026-12-02 | Éditeurs & environnements de dev | GNU Stow pour gérer ses dotfiles | 2026/S49/3-mercredi-editeurs-gnu-stow-dotfiles.md
