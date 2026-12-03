@@ -159,3 +159,5 @@
 - 2026-12-01 | Outils | tmux, le multiplexeur de terminal | 2026/S49/2-mardi-outils-tmux.md
 - 2026-12-02 | Société & économie | Ivar Kreuger, le « roi des allumettes » | 2026/S49/3-mercredi-societe-economie-ivar-kreuger-roi-allumettes.md
 - 2026-12-02 | Éditeurs & environnements de dev | GNU Stow pour gérer ses dotfiles | 2026/S49/3-mercredi-editeurs-gnu-stow-dotfiles.md
+- 2026-12-03 | Arts & culture | La découverte de la grotte de Lascaux | 2026/S49/4-jeudi-arts-culture-decouverte-grotte-lascaux.md
+- 2026-12-03 | Conception orientée objet | Le principe d'information hiding de David Parnas | 2026/S49/4-jeudi-poo-information-hiding-parnas.md
