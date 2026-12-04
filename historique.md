@@ -161,3 +161,5 @@
 - 2026-12-02 | Éditeurs & environnements de dev | GNU Stow pour gérer ses dotfiles | 2026/S49/3-mercredi-editeurs-gnu-stow-dotfiles.md
 - 2026-12-03 | Arts & culture | La découverte de la grotte de Lascaux | 2026/S49/4-jeudi-arts-culture-decouverte-grotte-lascaux.md
 - 2026-12-03 | Conception orientée objet | Le principe d'information hiding de David Parnas | 2026/S49/4-jeudi-poo-information-hiding-parnas.md
+- 2026-12-04 | Philosophie & psychologie | Le dilemme du tramway | 2026/S49/5-vendredi-philosophie-psychologie-dilemme-tramway.md
+- 2026-12-04 | Design Patterns | Le pattern Chain of Responsibility | 2026/S49/5-vendredi-design-patterns-chain-of-responsibility.md
