@@ -165,3 +165,5 @@
 - 2026-12-04 | Design Patterns | Le pattern Chain of Responsibility | 2026/S49/5-vendredi-design-patterns-chain-of-responsibility.md
 - 2026-12-05 | Géographie & nature | L'œil du Sahara (structure de Richat) | 2026/S49/6-samedi-geographie-nature-oeil-du-sahara-richat.md
 - 2026-12-05 | Architecture logicielle | Le pattern Bulkhead | 2026/S49/6-samedi-architecture-bulkhead.md
+- 2026-12-06 | Approfondissement | Le dilemme du tramway | 2026/S49/7-dimanche-approfondissement-dilemme-tramway.md
+- 2026-12-06 | Approfondissement | Le pattern Bulkhead | 2026/S49/7-dimanche-approfondissement-code-bulkhead.md
