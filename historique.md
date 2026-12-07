@@ -167,3 +167,5 @@
 - 2026-12-05 | Architecture logicielle | Le pattern Bulkhead | 2026/S49/6-samedi-architecture-bulkhead.md
 - 2026-12-06 | Approfondissement | Le dilemme du tramway | 2026/S49/7-dimanche-approfondissement-dilemme-tramway.md
 - 2026-12-06 | Approfondissement | Le pattern Bulkhead | 2026/S49/7-dimanche-approfondissement-code-bulkhead.md
+- 2026-12-07 | Histoire | La Grande Puanteur de Londres (1858) | 2026/S50/1-lundi-histoire-grande-puanteur-londres-1858.md
+- 2026-12-07 | Langage & écosystème | L'alignement mémoire et le padding des structures en C | 2026/S50/1-lundi-langage-c-alignement-padding-structures.md
