@@ -169,3 +169,5 @@
 - 2026-12-06 | Approfondissement | Le pattern Bulkhead | 2026/S49/7-dimanche-approfondissement-code-bulkhead.md
 - 2026-12-07 | Histoire | La Grande Puanteur de Londres (1858) | 2026/S50/1-lundi-histoire-grande-puanteur-londres-1858.md
 - 2026-12-07 | Langage & écosystème | L'alignement mémoire et le padding des structures en C | 2026/S50/1-lundi-langage-c-alignement-padding-structures.md
+- 2026-12-08 | Sciences | Louis Pasteur et le premier vaccin contre la rage | 2026/S50/2-mardi-sciences-pasteur-vaccin-rage-joseph-meister.md
+- 2026-12-08 | Outils | hyperfine, l'outil de benchmark en ligne de commande | 2026/S50/2-mardi-outils-hyperfine.md
