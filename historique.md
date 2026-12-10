@@ -173,3 +173,5 @@
 - 2026-12-08 | Outils | hyperfine, l'outil de benchmark en ligne de commande | 2026/S50/2-mardi-outils-hyperfine.md
 - 2026-12-09 | Société & économie | La tulipomanie hollandaise | 2026/S50/3-mercredi-societe-economie-tulipomanie-hollandaise.md
 - 2026-12-09 | Éditeurs & environnements de dev | mise, le gestionnaire de versions moderne | 2026/S50/3-mercredi-editeurs-mise-gestionnaire-versions.md
+- 2026-12-10 | Arts & culture | « Fountain » de Marcel Duchamp | 2026/S50/4-jeudi-arts-culture-fountain-duchamp.md
+- 2026-12-10 | Conception orientée objet | Le couplage et la cohésion en conception logicielle | 2026/S50/4-jeudi-poo-couplage-cohesion.md
