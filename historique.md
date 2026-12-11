@@ -175,3 +175,5 @@
 - 2026-12-09 | Éditeurs & environnements de dev | mise, le gestionnaire de versions moderne | 2026/S50/3-mercredi-editeurs-mise-gestionnaire-versions.md
 - 2026-12-10 | Arts & culture | « Fountain » de Marcel Duchamp | 2026/S50/4-jeudi-arts-culture-fountain-duchamp.md
 - 2026-12-10 | Conception orientée objet | Le couplage et la cohésion en conception logicielle | 2026/S50/4-jeudi-poo-couplage-cohesion.md
+- 2026-12-11 | Philosophie & psychologie | L'effet Pygmalion | 2026/S50/5-vendredi-philosophie-psychologie-effet-pygmalion.md
+- 2026-12-11 | Design Patterns | Le pattern Composite | 2026/S50/5-vendredi-design-patterns-composite.md
