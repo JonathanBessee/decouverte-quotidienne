@@ -177,3 +177,5 @@
 - 2026-12-10 | Conception orientée objet | Le couplage et la cohésion en conception logicielle | 2026/S50/4-jeudi-poo-couplage-cohesion.md
 - 2026-12-11 | Philosophie & psychologie | L'effet Pygmalion | 2026/S50/5-vendredi-philosophie-psychologie-effet-pygmalion.md
 - 2026-12-11 | Design Patterns | Le pattern Composite | 2026/S50/5-vendredi-design-patterns-composite.md
+- 2026-12-12 | Géographie & nature | Le Grand Trou Bleu du Belize | 2026/S50/6-samedi-geographie-nature-grand-trou-bleu-belize.md
+- 2026-12-12 | Architecture logicielle | Le pattern Anti-Corruption Layer | 2026/S50/6-samedi-architecture-anti-corruption-layer.md
