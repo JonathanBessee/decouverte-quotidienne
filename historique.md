@@ -179,3 +179,5 @@
 - 2026-12-11 | Design Patterns | Le pattern Composite | 2026/S50/5-vendredi-design-patterns-composite.md
 - 2026-12-12 | Géographie & nature | Le Grand Trou Bleu du Belize | 2026/S50/6-samedi-geographie-nature-grand-trou-bleu-belize.md
 - 2026-12-12 | Architecture logicielle | Le pattern Anti-Corruption Layer | 2026/S50/6-samedi-architecture-anti-corruption-layer.md
+- 2026-12-13 | Approfondissement | « Fountain » de Marcel Duchamp | 2026/S50/7-dimanche-approfondissement-fountain-duchamp.md
+- 2026-12-13 | Approfondissement | Le couplage et la cohésion | 2026/S50/7-dimanche-approfondissement-code-couplage-cohesion.md
