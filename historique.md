@@ -185,3 +185,5 @@
 - 2026-12-14 | Langage & écosystème | Les sealed classes et le pattern matching exhaustif en Java | 2026/S51/1-lundi-langage-java-sealed-classes.md
 - 2026-12-15 | Sciences | La découverte de CRISPR-Cas9 | 2026/S51/2-mardi-sciences-crispr-cas9.md
 - 2026-12-15 | Outils | delta, le pager Git avec coloration syntaxique | 2026/S51/2-mardi-outils-delta-git-diff.md
+- 2026-12-16 | Société & économie | La bulle de la Compagnie des mers du Sud | 2026/S51/3-mercredi-societe-economie-south-sea-bubble.md
+- 2026-12-16 | Éditeurs & environnements de dev | Le fichier ~/.ssh/config | 2026/S51/3-mercredi-editeurs-ssh-config.md
