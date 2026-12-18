@@ -189,3 +189,5 @@
 - 2026-12-16 | Éditeurs & environnements de dev | Le fichier ~/.ssh/config | 2026/S51/3-mercredi-editeurs-ssh-config.md
 - 2026-12-17 | Arts & culture | L'Autochrome des frères Lumière | 2026/S51/4-jeudi-arts-culture-autochrome-lumiere.md
 - 2026-12-17 | Conception orientée objet | Le principe GRASP Information Expert | 2026/S51/4-jeudi-poo-grasp-information-expert.md
+- 2026-12-18 | Philosophie & psychologie | L'effet Dunning-Kruger | 2026/S51/5-vendredi-philosophie-psychologie-effet-dunning-kruger.md
+- 2026-12-18 | Design Patterns | Le pattern Memento | 2026/S51/5-vendredi-design-patterns-memento.md
