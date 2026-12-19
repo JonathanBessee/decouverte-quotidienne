@@ -191,3 +191,5 @@
 - 2026-12-17 | Conception orientée objet | Le principe GRASP Information Expert | 2026/S51/4-jeudi-poo-grasp-information-expert.md
 - 2026-12-18 | Philosophie & psychologie | L'effet Dunning-Kruger | 2026/S51/5-vendredi-philosophie-psychologie-effet-dunning-kruger.md
 - 2026-12-18 | Design Patterns | Le pattern Memento | 2026/S51/5-vendredi-design-patterns-memento.md
+- 2026-12-19 | Géographie & nature | Le mont Roraima | 2026/S51/6-samedi-geographie-nature-mont-roraima.md
+- 2026-12-19 | Architecture logicielle | Le Service Mesh | 2026/S51/6-samedi-architecture-service-mesh.md
