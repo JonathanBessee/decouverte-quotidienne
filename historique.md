@@ -193,3 +193,5 @@
 - 2026-12-18 | Design Patterns | Le pattern Memento | 2026/S51/5-vendredi-design-patterns-memento.md
 - 2026-12-19 | Géographie & nature | Le mont Roraima | 2026/S51/6-samedi-geographie-nature-mont-roraima.md
 - 2026-12-19 | Architecture logicielle | Le Service Mesh | 2026/S51/6-samedi-architecture-service-mesh.md
+- 2026-12-20 | Approfondissement | CRISPR-Cas9 | 2026/S51/7-dimanche-approfondissement-crispr-cas9.md
+- 2026-12-20 | Approfondissement | Le Service Mesh | 2026/S51/7-dimanche-approfondissement-code-service-mesh.md
