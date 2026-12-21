@@ -195,3 +195,5 @@
 - 2026-12-19 | Architecture logicielle | Le Service Mesh | 2026/S51/6-samedi-architecture-service-mesh.md
 - 2026-12-20 | Approfondissement | CRISPR-Cas9 | 2026/S51/7-dimanche-approfondissement-crispr-cas9.md
 - 2026-12-20 | Approfondissement | Le Service Mesh | 2026/S51/7-dimanche-approfondissement-code-service-mesh.md
+- 2026-12-21 | Histoire | Le naufrage du Vasa | 2026/S52/1-lundi-histoire-naufrage-vasa.md
+- 2026-12-21 | Langage & écosystème | Les discriminated unions en TypeScript | 2026/S52/1-lundi-langage-typescript-discriminated-unions.md
