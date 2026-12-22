@@ -197,3 +197,5 @@
 - 2026-12-20 | Approfondissement | Le Service Mesh | 2026/S51/7-dimanche-approfondissement-code-service-mesh.md
 - 2026-12-21 | Histoire | Le naufrage du Vasa | 2026/S52/1-lundi-histoire-naufrage-vasa.md
 - 2026-12-21 | Langage & écosystème | Les discriminated unions en TypeScript | 2026/S52/1-lundi-langage-typescript-discriminated-unions.md
+- 2026-12-22 | Sciences | La première détection des ondes gravitationnelles | 2026/S52/2-mardi-sciences-ondes-gravitationnelles-ligo.md
+- 2026-12-22 | Outils | just, le lanceur de tâches en ligne de commande | 2026/S52/2-mardi-outils-just.md
