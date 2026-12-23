@@ -199,3 +199,5 @@
 - 2026-12-21 | Langage & écosystème | Les discriminated unions en TypeScript | 2026/S52/1-lundi-langage-typescript-discriminated-unions.md
 - 2026-12-22 | Sciences | La première détection des ondes gravitationnelles | 2026/S52/2-mardi-sciences-ondes-gravitationnelles-ligo.md
 - 2026-12-22 | Outils | just, le lanceur de tâches en ligne de commande | 2026/S52/2-mardi-outils-just.md
+- 2026-12-23 | Société & économie | La cigarette-monnaie dans les camps de prisonniers de guerre | 2026/S52/3-mercredi-societe-economie-cigarette-monnaie-camp-prisonniers.md
+- 2026-12-23 | Éditeurs & environnements de dev | ngrok, exposer son serveur local sur Internet | 2026/S52/3-mercredi-editeurs-ngrok.md
