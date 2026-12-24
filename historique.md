@@ -201,3 +201,5 @@
 - 2026-12-22 | Outils | just, le lanceur de tâches en ligne de commande | 2026/S52/2-mardi-outils-just.md
 - 2026-12-23 | Société & économie | La cigarette-monnaie dans les camps de prisonniers de guerre | 2026/S52/3-mercredi-societe-economie-cigarette-monnaie-camp-prisonniers.md
 - 2026-12-23 | Éditeurs & environnements de dev | ngrok, exposer son serveur local sur Internet | 2026/S52/3-mercredi-editeurs-ngrok.md
+- 2026-12-24 | Arts & culture | Le manuscrit de Voynich | 2026/S52/4-jeudi-arts-culture-manuscrit-voynich.md
+- 2026-12-24 | Conception orientée objet | Rendre les états illégaux impossibles à représenter | 2026/S52/4-jeudi-poo-illegal-states-unrepresentable.md
