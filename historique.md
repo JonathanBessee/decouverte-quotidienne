@@ -203,3 +203,5 @@
 - 2026-12-23 | Éditeurs & environnements de dev | ngrok, exposer son serveur local sur Internet | 2026/S52/3-mercredi-editeurs-ngrok.md
 - 2026-12-24 | Arts & culture | Le manuscrit de Voynich | 2026/S52/4-jeudi-arts-culture-manuscrit-voynich.md
 - 2026-12-24 | Conception orientée objet | Rendre les états illégaux impossibles à représenter | 2026/S52/4-jeudi-poo-illegal-states-unrepresentable.md
+- 2026-12-25 | Philosophie & psychologie | L'expérience de la poupée Bobo | 2026/S52/5-vendredi-philosophie-psychologie-poupee-bobo-bandura.md
+- 2026-12-25 | Design Patterns | Le pattern Mediator | 2026/S52/5-vendredi-design-patterns-mediator.md
