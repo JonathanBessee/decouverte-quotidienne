@@ -207,3 +207,5 @@
 - 2026-12-25 | Design Patterns | Le pattern Mediator | 2026/S52/5-vendredi-design-patterns-mediator.md
 - 2026-12-26 | Géographie & nature | Le mont Kailash | 2026/S52/6-samedi-geographie-nature-mont-kailash.md
 - 2026-12-26 | Architecture logicielle | Le théorème CAP | 2026/S52/6-samedi-architecture-theoreme-cap.md
+- 2026-12-27 | Approfondissement | Les ondes gravitationnelles | 2026/S52/7-dimanche-approfondissement-ondes-gravitationnelles.md
+- 2026-12-27 | Approfondissement | Le théorème CAP | 2026/S52/7-dimanche-approfondissement-code-theoreme-cap.md
