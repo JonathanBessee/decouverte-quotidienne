@@ -209,3 +209,5 @@
 - 2026-12-26 | Architecture logicielle | Le théorème CAP | 2026/S52/6-samedi-architecture-theoreme-cap.md
 - 2026-12-27 | Approfondissement | Les ondes gravitationnelles | 2026/S52/7-dimanche-approfondissement-ondes-gravitationnelles.md
 - 2026-12-27 | Approfondissement | Le théorème CAP | 2026/S52/7-dimanche-approfondissement-code-theoreme-cap.md
+- 2026-12-28 | Histoire | Les Radium Girls | 2026/S53/1-lundi-histoire-radium-girls.md
+- 2026-12-28 | Langage & écosystème | Le GIL (Global Interpreter Lock) en Python | 2026/S53/1-lundi-langage-python-gil.md
