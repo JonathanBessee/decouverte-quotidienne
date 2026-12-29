@@ -211,3 +211,5 @@
 - 2026-12-27 | Approfondissement | Le théorème CAP | 2026/S52/7-dimanche-approfondissement-code-theoreme-cap.md
 - 2026-12-28 | Histoire | Les Radium Girls | 2026/S53/1-lundi-histoire-radium-girls.md
 - 2026-12-28 | Langage & écosystème | Le GIL (Global Interpreter Lock) en Python | 2026/S53/1-lundi-langage-python-gil.md
+- 2026-12-29 | Sciences | La découverte du boson de Higgs | 2026/S53/2-mardi-sciences-boson-de-higgs.md
+- 2026-12-29 | Outils | watchexec, relancer une commande à chaque modification de fichier | 2026/S53/2-mardi-outils-watchexec.md
