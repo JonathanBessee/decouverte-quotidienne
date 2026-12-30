@@ -213,3 +213,5 @@
 - 2026-12-28 | Langage & écosystème | Le GIL (Global Interpreter Lock) en Python | 2026/S53/1-lundi-langage-python-gil.md
 - 2026-12-29 | Sciences | La découverte du boson de Higgs | 2026/S53/2-mardi-sciences-boson-de-higgs.md
 - 2026-12-29 | Outils | watchexec, relancer une commande à chaque modification de fichier | 2026/S53/2-mardi-outils-watchexec.md
+- 2026-12-30 | Société & économie | La bulle Internet | 2026/S53/3-mercredi-societe-economie-bulle-internet-dot-com.md
+- 2026-12-30 | Éditeurs & environnements de dev | WezTerm, l'émulateur de terminal moderne | 2026/S53/3-mercredi-editeurs-wezterm.md
