@@ -215,3 +215,5 @@
 - 2026-12-29 | Outils | watchexec, relancer une commande à chaque modification de fichier | 2026/S53/2-mardi-outils-watchexec.md
 - 2026-12-30 | Société & économie | La bulle Internet | 2026/S53/3-mercredi-societe-economie-bulle-internet-dot-com.md
 - 2026-12-30 | Éditeurs & environnements de dev | WezTerm, l'émulateur de terminal moderne | 2026/S53/3-mercredi-editeurs-wezterm.md
+- 2026-12-31 | Arts & culture | La tapisserie de Bayeux | 2026/S53/4-jeudi-arts-culture-tapisserie-de-bayeux.md
+- 2026-12-31 | Conception orientée objet | Programmer pour une interface, pas pour une implémentation | 2026/S53/4-jeudi-poo-program-to-interface.md
