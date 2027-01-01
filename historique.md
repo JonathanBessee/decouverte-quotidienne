@@ -217,3 +217,5 @@
 - 2026-12-30 | Éditeurs & environnements de dev | WezTerm, l'émulateur de terminal moderne | 2026/S53/3-mercredi-editeurs-wezterm.md
 - 2026-12-31 | Arts & culture | La tapisserie de Bayeux | 2026/S53/4-jeudi-arts-culture-tapisserie-de-bayeux.md
 - 2026-12-31 | Conception orientée objet | Programmer pour une interface, pas pour une implémentation | 2026/S53/4-jeudi-poo-program-to-interface.md
+- 2027-01-01 | Philosophie & psychologie | Les faux souvenirs d'Elizabeth Loftus | 2026/S53/5-vendredi-philosophie-psychologie-faux-souvenirs-loftus.md
+- 2027-01-01 | Design Patterns | Le pattern Singleton | 2026/S53/5-vendredi-design-patterns-singleton.md
