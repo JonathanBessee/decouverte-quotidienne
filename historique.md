@@ -219,3 +219,5 @@
 - 2026-12-31 | Conception orientée objet | Programmer pour une interface, pas pour une implémentation | 2026/S53/4-jeudi-poo-program-to-interface.md
 - 2027-01-01 | Philosophie & psychologie | Les faux souvenirs d'Elizabeth Loftus | 2026/S53/5-vendredi-philosophie-psychologie-faux-souvenirs-loftus.md
 - 2027-01-01 | Design Patterns | Le pattern Singleton | 2026/S53/5-vendredi-design-patterns-singleton.md
+- 2027-01-02 | Géographie & nature | Les cheminées de fées de Cappadoce | 2026/S53/6-samedi-geographie-nature-cheminees-de-fees-cappadoce.md
+- 2027-01-02 | Architecture logicielle | Le pattern Idempotency Key | 2026/S53/6-samedi-architecture-idempotency-key.md
